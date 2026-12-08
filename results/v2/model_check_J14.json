@@ -1,0 +1,221 @@
+{
+ "model": "J14",
+ "model_dir": "Qwen3-14B-int4-ov",
+ "questions": [
+  {
+   "q": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유를 두 문장으로 설명해 주세요.",
+   "answer": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유는 해킹이나 정보 유출을 방지하기 위해서이며, 비밀번호가 노출되었을 경우의 위험을 줄이기 위해서입니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 5.416
+  },
+  {
+   "q": "의심스러운 메일을 받았을 때 직원이 해야 할 일을 세 가지만 짧게 적어 주세요.",
+   "answer": "1. **메일을 삭제하지 않고 보관**  \n2. **정보보안 담당자에게 신고**  \n3. **의심스러운 링크나 첨부파일은 절대 클릭하지 않음**",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 6.23
+  },
+  {
+   "q": "'접근 권한 검토'가 무엇인지 처음 입사한 사람에게 한 문단으로 설명해 주세요.",
+   "answer": "\"접근 권한 검토\"는 회사 내 정보 시스템이나 자원에 대한 사용 권한이 적절하게 설정되어 있는지 확인하고, 필요 없는 접근이 없는지 점검하는 과정입니다. 처음 입사한 사람은 자신의 업무에 필요한 정보만 접근할 수 있도록 권한이 설정되어 있는지 확인하고, 보안 위험을 방지하기 위해 정확한 접근 범위를 파악하는 것이 중요합니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 10.207
+  }
+ ],
+ "judgment": [
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 정보보호팀은 매년 상반기에 모의 해킹 훈련을 실시한다.\n\n이 문장이 더 자연스럽고, 사내 보안 지침 문서에 적합합니다.  \n\"정보보호팀은... 실시한다\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "JSON: {\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 서버 관리자는 매일 아침 시스템 로그를 확인한다.  \n나) 시스템 로그를 매일 아침 서버 관리자는 확인한다.\n\n두 문장은 문법적으로 다소 차이가 있지만, **\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "두 문장은 문법적으로 올바르고 의미적으로 동일한 내용을 담고 있습니다. 다만, 자연스러운 표현으로 보자면 **\"나)\"**가 더 흔하고 자연스러운 문장 구조입니다.\n---retry---\n{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "나) 각 부서장은 월말마다 부서원의 접근 권한을 재검토한다.\n\n이 문장은 문법적으로 더 자연스럽고, 주어(각 부서장)가 문장의 시작에 위치해 있어 읽\n---retry---\n{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 방화벽은 자동으로 의심스러운 접속을 차단한다.\n\n이 문장이 더 자연스럽고, 사내 보안 지침과 같은 공식적인 문서에 적합합니다.  \n\"나\"는 문법적으로\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 보안 담당자는 외부 감사 전에 취약점 점검 결과를 정리한다.  \n나) 외부 감사 전에 취약점 점검 결과를 보안 담당자는 정리한다.\n\n두\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "두 문장은 문법적으로 거의 동일하며, 의미적으로도 거의 같지만, 문장의 자연스러움과 표현의 흐름에서 살짝 차이가 있습니다.\n\n- **가)** \"외부 감사 전에 취약점 �\n---retry---\n{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 직원들은 회의실에서 화면 공유 기능을 사용할 수 있다.  \n나) 화면 공유 기능을 회의실에서 직원들은 사용할 수 있다.\n\n두 문장은 문법적으로 모두 올바\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "두 문장은 문법적으로 거의 동일하며, 의미적으로도 거의 같지만, 문장의 자연스러움과 표현의 흐름에서 살짝 차이가 있습니다.\n\n- **가)** \"화면 공유 기능을 회의실\n---retry---\n{\"answer\":\"<나>\"}"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 시스템은 30분마다 사용자 세션을 갱신한다.\n\n이 문장이 더 자연스럽고, 사내 보안 지침과 같은 공식적인 문서에 적합합니다.  \n\"나\"는 문법적으로\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "나) 시스템은 30분마다 사용자 세션을 갱신한다.\n\n이 문장이 더 자연스럽고, 사내 보안 지침과 같은 공식적인 문서에 적합합니다.  \n\"시스템은\"이라는 주어\n---retry---\n{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 운영팀은 야간에 보안 패치를 일괄 적용한다.\n\n이 문장은 문법적으로 더 자연스럽고, 사내 보안 지침과 같은 공식적인 문서에 적합한 표현입니다.  \n\"나)\"\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "나) 운영팀은 야간에 보안 패치를 일괄 적용한다.\n\n이 문장은 문법적으로 더 자연스럽고, 공식 문서나 사내 보안 지침과 같은 문서에서 더 적절하게 사용될 수 있습니다.\n---retry---\n{\"answer\":\"나\"}"
+  }
+ ],
+ "original_preferred": 20,
+ "n": 20,
+ "rate": 1.0,
+ "passed": true,
+ "picks": {
+  "orig": 20,
+  "alt": 0,
+  "같음": 0,
+  "null": 0
+ },
+ "position_bias_first": 10,
+ "seconds": 0.0
+}

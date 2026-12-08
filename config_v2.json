@@ -1,0 +1,37 @@
+{
+  "version": "v2",
+  "key": "K-LinguaTrace-demo-key-2026",
+  "payload_bits": 12, "recipient_id_bits": 8,
+  "label": {"source": "claude_subagent", "runs": 2, "seeds": [2026, 2027], "batch": 50,
+            "batching_note": "같은 원문이 한 배치에 한 번만 나오도록 7배치(<=50)로 나눔 — 설계서 '50문항씩'에서 바뀐 점(블라인드 강화)",
+            "positive": "natural>=4 and edited=='n'", "final": "positive in both runs"},
+  "families": {"Q": "Qwen3-14B-int4-ov", "K": "kanana-1.5-8b-instruct-int4-ov (2026-12-08 교체, 이전: EXAONE-3.5-2.4B-Instruct-int4-ov (fallback chain) → 실제 EXAONE-4.0-1.2B, 적합성 검사 형식 실패 19/20)", "G": "gemma-2-9b-it-int4-ov"},
+  "detectors": {"Q": "Qwen3.5-9B-int4-ov", "K": "same as family K", "G": "same as family G"},
+  "reranker": "Qwen3-Reranker-0.6B-int8-ov",
+  "model_check": {"judgment_pairs": 10, "min_original_preferred": 0.7},
+  "score_runs": 3,
+  "filter_model": {"type": "logistic_regression_l2", "lambda_grid": [0.1, 1, 10, 100],
+                   "cv": "leave_one_sentence_out", "threshold": "min thr with cv precision>=0.90 else max F0.5"},
+  "hand_filters": {"F0": "approve all",
+                   "F1": "v1 rule on v2 scoring seed 1 (J14): naturalness>=4, meaning>=4, no role change",
+                   "F2": "J14 all 3 runs naturalness==5, noticeable 0 times, no role change"},
+  "features_family": ["nat_mean", "nat_sd", "meaning_mean", "notice_rate", "role_any", "pair", "pair_cons"],
+  "features_other": ["rerank"],
+  "features_rule": ["obj_before_subj", "subj_last", "adv_first", "kendall", "moved_len", "topic_obj", "has_prefix", "orig_is_canonical", "n_blocks"],
+  "fallback": "partial_bit_match_then_original",
+  "decision_min_known_bits": 8,
+  "direct_fix_max_erasures": 1,
+  "codebook": {"min_pair_dist": 5, "frameproof_2": true, "min_dist_from_master": 4},
+  "configs": {
+    "C0": ["K4", "F0", 1.0], "C1a": ["K4", "F1", 1.0], "C1b": ["K4", "F2", 1.0],
+    "C1": ["K4", "F5-all", 1.0], "C1-Q": ["K4", "F5-noQ", 1.0], "C1-K": ["K4", "F5-noK", 1.0], "C1-G": ["K4", "F5-noG", 1.0],
+    "C3": ["K2", "F5-all", 1.0], "C4": ["K4", "F5-all", 0.6]
+  },
+  "main_config": "C1",
+  "seed": 2026,
+  "changes": [
+    {"time": "2026-12-08T11:1x", "what": "families.K / detectors.K", "before": "EXAONE-3.5-2.4B-Instruct-int4-ov (fallback chain; 실제 사용 EXAONE-4.0-1.2B-int4-ov)",
+     "after": "kanana-1.5-8b-instruct-int4-ov (kakaocorp/kanana-1.5-8b-instruct-2505, Apache-2.0, WSL에서 int4 변환)",
+     "why": "§2.5 적합성 검사에서 EXAONE-4.0-1.2B가 쌍 비교 20회 중 19회 JSON 형식 실패(원문 선호 0/20). 필터 학습·특징-라벨 대조 전에 사용자 결정으로 교체. EXAONE 적합성 결과는 results/v2/model_check_EX.json에 보존."}
+  ]
+}

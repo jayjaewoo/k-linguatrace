@@ -1,0 +1,247 @@
+﻿item,set,sentence_id,order,is_original,text,nat1,edit1,pos1,nat2,edit2,pos2,label
+T06_OAS,train,T06,OAS,False,취약점 점검 결과를 외부 감사 전에 보안 담당자는 정리한다.,2,y,False,2,y,False,False
+B04_AOS,test,B04,AOS,False,90일마다 비밀번호를 모든 사용자는 변경해야 한다.,2,y,False,2,y,False,False
+B01_ASO,test,B01,ASO,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다.,5,n,True,5,n,True,True
+H05_OAS,test,H05,OAS,False,VPN 계정을 원격 근무자에 한해 회사는 발급한다.,2,y,False,2,y,False,False
+H06_OSA,test,H06,OSA,False,개인 휴대폰을 관리자만 서버실에 반입할 수 있다.,2,y,False,2,y,False,False
+T08_AOS,train,T08,AOS,False,30분마다 사용자 세션을 시스템은 갱신한다.,2,y,False,2,y,False,False
+B11_SAO,test,B11,SAO,True,관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다.,5,n,True,5,n,True,True
+B07_OAS,test,B07,OAS,False,개인정보 처리 기록을 분기별로 감사 담당자는 점검한다.,2,y,False,2,y,False,False
+T09_SAO,train,T09,SAO,True,법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.,5,n,True,5,n,True,True
+T04_AOS,train,T04,AOS,False,월말마다 부서원의 접근 권한을 각 부서장은 재검토한다.,2,y,False,2,y,False,False
+T24_OSA,train,T24,OSA,False,작년에 입사한 직원의 계정을 보안팀이 지난달에 점검했다.,3,y,False,4,n,True,False
+T15_OAS,train,T15,OAS,False,피싱 메일 대응 교육을 매 분기 보안팀은 진행한다.,2,y,False,2,y,False,False
+T11_AOS,train,T11,AOS,False,원격으로 분실된 노트북의 데이터를 관리자는 삭제할 수 있다.,2,y,False,2,y,False,False
+B06_SAO,test,B06,SAO,True,인사팀은 퇴사 당일에 해당 직원의 계정을 비활성화한다.,5,n,True,5,n,True,True
+T18_SO,train,T18,SO,True,"또한, 모든 방문객은 출입 기록을 남겨야 한다.",5,n,True,5,n,True,True
+B08_ASO,test,B08,ASO,False,암호화된 채널로 개발팀은 소스 코드를 전송한다.,4,n,True,3,y,False,False
+B09_SAO,test,B09,SAO,True,외부 협력사는 사전 승인 없이 내부 문서를 복사할 수 없다.,5,n,True,5,n,True,True
+B02_AOS,test,B02,AOS,False,매일 새벽 3시에 전체 데이터를 백업 서버는 복제한다.,2,y,False,2,y,False,False
+T03_AOS,train,T03,AOS,False,매일 아침 시스템 로그를 서버 관리자는 확인한다.,2,y,False,2,y,False,False
+B10_OAS,test,B10,OAS,False,기밀 자료를 공용 모니터에 보안 담당자는 표시하지 않는다.,2,y,False,2,y,False,False
+T16_SOA,train,T16,SOA,False,백업 시스템은 복제본을 별도 건물에 보관한다.,5,n,True,5,n,True,True
+B13_SO,test,B13,SO,True,그러나 임시 계정은 관리자 권한을 가질 수 없다.,5,n,True,4,n,True,True
+H02_SAO,test,H02,SAO,True,보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다.,2,n,False,2,n,False,False
+T20_OSA,train,T20,OSA,False,코드 검토를 개발자도 배포 전에 받아야 한다.,2,y,False,3,y,False,False
+T17_ASO,train,T17,ASO,False,비밀번호를 다섯 번 틀리면 즉시 시스템은 계정을 잠근다.,3,y,False,3,y,False,False
+B03_AOS,test,B03,AOS,False,매우 신속하게 침해 사고의 원인을 보안팀은 분석한다.,1,y,False,1,y,False,False
+T12_AOS,train,T12,AOS,False,무작위로 출입 기록을 감사팀은 추출한다.,2,y,False,2,y,False,False
+H03_SAO,test,H03,SAO,True,협력사 직원도 출입 시에 방문증을 패용해야 한다.,5,n,True,5,n,True,True
+T21_SAO,train,T21,SAO,True,담당자가 고객에게 유출 사실을 통보한다.,5,n,True,5,n,True,True
+T02_ASO,train,T02,ASO,False,입사 첫 주에 신규 입사자는 보안 서약서를 제출한다.,5,n,True,5,n,True,True
+T01_ASO,train,T01,ASO,False,매년 상반기에 정보보호팀은 모의 해킹 훈련을 실시한다.,5,n,True,4,n,True,True
+T14_OAS,train,T14,OAS,False,시제품을 실험실 밖으로 연구원은 반출할 수 없다.,2,y,False,2,y,False,False
+T22_OSA,train,T22,OSA,False,임시 권한을 보안책임자는 긴급 상황에 한해 부여한다.,2,y,False,2,y,False,False
+B05_OSA,test,B05,OSA,False,다중 인증 코드를 시스템은 로그인 화면에서 요구한다.,2,y,False,3,y,False,False
+T05_AOS,train,T05,AOS,False,자동으로 의심스러운 접속을 방화벽은 차단한다.,2,y,False,2,y,False,False
+T07_ASO,train,T07,ASO,False,회의실에서 직원들은 화면 공유 기능을 사용할 수 있다.,5,n,True,5,n,True,True
+T09_SOA,train,T09,SOA,False,법무팀은 비밀유지 조항을 계약 체결 전에 검토한다.,5,n,True,4,n,True,True
+H03_AOS,test,H03,AOS,False,출입 시에 방문증을 협력사 직원도 패용해야 한다.,2,y,False,3,y,False,False
+T05_OAS,train,T05,OAS,False,의심스러운 접속을 자동으로 방화벽은 차단한다.,1,y,False,2,y,False,False
+B10_OSA,test,B10,OSA,False,기밀 자료를 보안 담당자는 공용 모니터에 표시하지 않는다.,2,y,False,3,y,False,False
+T19_OA,train,T19,OA,True,이 자료는 사내망에서만 열람할 수 있다.,5,n,True,5,n,True,True
+T01_OAS,train,T01,OAS,False,모의 해킹 훈련을 매년 상반기에 정보보호팀은 실시한다.,2,y,False,2,y,False,False
+T14_ASO,train,T14,ASO,False,실험실 밖으로 연구원은 시제품을 반출할 수 없다.,3,y,False,3,y,False,False
+B04_OSA,test,B04,OSA,False,비밀번호를 모든 사용자는 90일마다 변경해야 한다.,2,y,False,2,y,False,False
+T13_OSA,train,T13,OSA,False,제공받은 자료를 협력사는 계약 종료 후 반납해야 한다.,2,y,False,2,y,False,False
+B02_OAS,test,B02,OAS,False,전체 데이터를 매일 새벽 3시에 백업 서버는 복제한다.,1,y,False,2,y,False,False
+T23_ASO,train,T23,ASO,False,주말에 경비원만 출입문을 개방할 수 있다.,5,n,True,4,n,True,True
+T16_ASO,train,T16,ASO,False,별도 건물에 백업 시스템은 복제본을 보관한다.,3,y,False,4,n,True,False
+B07_SOA,test,B07,SOA,False,감사 담당자는 개인정보 처리 기록을 분기별로 점검한다.,5,n,True,5,n,True,True
+T10_SOA,train,T10,SOA,False,운영팀은 보안 패치를 야간에 일괄 적용한다.,5,n,True,5,n,True,True
+H04_SOA,test,H04,SOA,False,담당자가 처리 결과를 고객에게 통지한다.,5,n,True,5,n,True,True
+H06_AOS,test,H06,AOS,False,서버실에 개인 휴대폰을 관리자만 반입할 수 있다.,3,y,False,3,y,False,False
+T15_ASO,train,T15,ASO,False,매 분기 보안팀은 피싱 메일 대응 교육을 진행한다.,5,n,True,5,n,True,True
+T22_AOS,train,T22,AOS,False,긴급 상황에 한해 임시 권한을 보안책임자는 부여한다.,2,y,False,2,y,False,False
+B12_SAO,test,B12,SAO,True,장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다.,5,n,True,5,n,True,True
+B06_SOA,test,B06,SOA,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.,5,n,True,4,n,True,True
+H05_AOS,test,H05,AOS,False,원격 근무자에 한해 VPN 계정을 회사는 발급한다.,2,y,False,2,y,False,False
+T02_AOS,train,T02,AOS,False,입사 첫 주에 보안 서약서를 신규 입사자는 제출한다.,2,y,False,2,y,False,False
+B16_S,test,B16,S,True,주말에는 외부 원격 접속이 차단된다.,5,n,True,5,n,True,True
+B08_SAO,test,B08,SAO,True,개발팀은 암호화된 채널로 소스 코드를 전송한다.,5,n,True,5,n,True,True
+T04_SOA,train,T04,SOA,False,각 부서장은 부서원의 접근 권한을 월말마다 재검토한다.,5,n,True,5,n,True,True
+T11_SAO,train,T11,SAO,True,관리자는 원격으로 분실된 노트북의 데이터를 삭제할 수 있다.,4,n,True,5,n,True,True
+B03_OSA,test,B03,OSA,False,침해 사고의 원인을 보안팀은 매우 신속하게 분석한다.,2,y,False,3,y,False,False
+B01_SOA,test,B01,SOA,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다.,5,n,True,4,n,True,True
+B05_ASO,test,B05,ASO,False,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.,4,n,True,4,n,True,True
+T24_OAS,train,T24,OAS,False,작년에 입사한 직원의 계정을 지난달에 보안팀이 점검했다.,3,y,False,2,y,False,False
+T03_OAS,train,T03,OAS,False,시스템 로그를 매일 아침 서버 관리자는 확인한다.,2,y,False,2,y,False,False
+T17_AOS,train,T17,AOS,False,비밀번호를 다섯 번 틀리면 즉시 계정을 시스템은 잠근다.,1,y,False,2,y,False,False
+T12_OAS,train,T12,OAS,False,출입 기록을 무작위로 감사팀은 추출한다.,2,y,False,1,y,False,False
+T21_SOA,train,T21,SOA,False,담당자가 유출 사실을 고객에게 통보한다.,5,n,True,5,n,True,True
+H02_SOA,test,H02,SOA,False,보안팀이 어제 퇴사한 직원의 노트북을 지난주에 회수했다.,3,n,False,2,n,False,False
+T07_SOA,train,T07,SOA,False,직원들은 화면 공유 기능을 회의실에서 사용할 수 있다.,4,n,True,4,n,True,True
+T20_SAO,train,T20,SAO,True,개발자도 배포 전에 코드 검토를 받아야 한다.,5,n,True,5,n,True,True
+T08_OSA,train,T08,OSA,False,사용자 세션을 시스템은 30분마다 갱신한다.,2,y,False,2,y,False,False
+T13_ASO,train,T13,ASO,False,계약 종료 후 협력사는 제공받은 자료를 반납해야 한다.,5,n,True,5,n,True,True
+T12_OSA,train,T12,OSA,False,출입 기록을 감사팀은 무작위로 추출한다.,2,y,False,2,y,False,False
+T16_OSA,train,T16,OSA,False,복제본을 백업 시스템은 별도 건물에 보관한다.,2,y,False,2,y,False,False
+T07_AOS,train,T07,AOS,False,회의실에서 화면 공유 기능을 직원들은 사용할 수 있다.,2,y,False,2,y,False,False
+H02_ASO,test,H02,ASO,False,지난주에 보안팀이 어제 퇴사한 직원의 노트북을 회수했다.,2,n,False,2,y,False,False
+T10_OSA,train,T10,OSA,False,보안 패치를 운영팀은 야간에 일괄 적용한다.,2,y,False,2,y,False,False
+B11_OAS,test,B11,OAS,False,직원 노트북을 매월 첫째 주에 관리자는 무작위로 점검한다.,2,y,False,2,y,False,False
+T21_ASO,train,T21,ASO,False,고객에게 담당자가 유출 사실을 통보한다.,3,y,False,3,y,False,False
+T17_SOA,train,T17,SOA,False,비밀번호를 다섯 번 틀리면 시스템은 계정을 즉시 잠근다.,5,n,True,5,n,True,True
+T06_AOS,train,T06,AOS,False,외부 감사 전에 취약점 점검 결과를 보안 담당자는 정리한다.,2,y,False,2,y,False,False
+B02_ASO,test,B02,ASO,False,매일 새벽 3시에 백업 서버는 전체 데이터를 복제한다.,5,n,True,5,n,True,True
+H06_ASO,test,H06,ASO,False,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.,4,n,True,4,n,True,True
+T04_ASO,train,T04,ASO,False,월말마다 각 부서장은 부서원의 접근 권한을 재검토한다.,5,n,True,5,n,True,True
+T08_OAS,train,T08,OAS,False,사용자 세션을 30분마다 시스템은 갱신한다.,2,y,False,2,y,False,False
+B10_AOS,test,B10,AOS,False,공용 모니터에 기밀 자료를 보안 담당자는 표시하지 않는다.,2,y,False,2,y,False,False
+B01_SAO,test,B01,SAO,True,관리자는 매주 금요일에 접근 권한 목록을 검토한다.,5,n,True,5,n,True,True
+B08_AOS,test,B08,AOS,False,암호화된 채널로 소스 코드를 개발팀은 전송한다.,2,y,False,2,y,False,False
+T09_AOS,train,T09,AOS,False,계약 체결 전에 비밀유지 조항을 법무팀은 검토한다.,2,y,False,2,y,False,False
+H03_OAS,test,H03,OAS,False,방문증을 출입 시에 협력사 직원도 패용해야 한다.,2,y,False,2,y,False,False
+T23_OSA,train,T23,OSA,False,출입문을 경비원만 주말에 개방할 수 있다.,2,y,False,2,y,False,False
+B07_AOS,test,B07,AOS,False,분기별로 개인정보 처리 기록을 감사 담당자는 점검한다.,2,y,False,2,y,False,False
+T01_SOA,train,T01,SOA,False,정보보호팀은 모의 해킹 훈련을 매년 상반기에 실시한다.,5,n,True,4,n,True,True
+B12_ASO,test,B12,ASO,False,장애가 발생하면 즉시 운영팀은 예비 서버를 가동한다.,4,n,True,3,y,False,False
+T02_OAS,train,T02,OAS,False,보안 서약서를 입사 첫 주에 신규 입사자는 제출한다.,2,y,False,2,y,False,False
+B09_AOS,test,B09,AOS,False,사전 승인 없이 내부 문서를 외부 협력사는 복사할 수 없다.,2,y,False,2,y,False,False
+B13_OS,test,B13,OS,False,그러나 관리자 권한을 임시 계정은 가질 수 없다.,2,y,False,2,y,False,False
+T20_SOA,train,T20,SOA,False,개발자도 코드 검토를 배포 전에 받아야 한다.,4,n,True,4,n,True,True
+T24_ASO,train,T24,ASO,False,지난달에 보안팀이 작년에 입사한 직원의 계정을 점검했다.,5,n,True,5,n,True,True
+H04_SAO,test,H04,SAO,True,담당자가 고객에게 처리 결과를 통지한다.,5,n,True,5,n,True,True
+T05_OSA,train,T05,OSA,False,의심스러운 접속을 방화벽은 자동으로 차단한다.,2,y,False,2,y,False,False
+B15_SO,test,B15,SO,True,"원칙적으로, 모든 직원은 보안 교육을 이수해야 한다.",5,n,True,5,n,True,True
+B12_OAS,test,B12,OAS,False,장애가 발생하면 예비 서버를 즉시 운영팀은 가동한다.,2,y,False,2,y,False,False
+B05_SOA,test,B05,SOA,False,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.,4,n,True,4,n,True,True
+B01_AOS,test,B01,AOS,False,매주 금요일에 접근 권한 목록을 관리자는 검토한다.,2,y,False,2,y,False,False
+H05_OSA,test,H05,OSA,False,VPN 계정을 회사는 원격 근무자에 한해 발급한다.,2,y,False,2,y,False,False
+B03_SOA,test,B03,SOA,False,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.,5,n,True,5,n,True,True
+T04_OAS,train,T04,OAS,False,부서원의 접근 권한을 월말마다 각 부서장은 재검토한다.,2,y,False,2,y,False,False
+H01_OA,test,H01,OA,True,이 문서는 외부 메신저로 공유하지 않는다.,5,n,True,5,n,True,True
+B02_OSA,test,B02,OSA,False,전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다.,2,y,False,2,y,False,False
+H06_SAO,test,H06,SAO,True,관리자만 서버실에 개인 휴대폰을 반입할 수 있다.,5,n,True,5,n,True,True
+T16_OAS,train,T16,OAS,False,복제본을 별도 건물에 백업 시스템은 보관한다.,2,y,False,2,y,False,False
+T01_OSA,train,T01,OSA,False,모의 해킹 훈련을 정보보호팀은 매년 상반기에 실시한다.,2,y,False,2,y,False,False
+H04_ASO,test,H04,ASO,False,고객에게 담당자가 처리 결과를 통지한다.,4,n,True,3,y,False,False
+T23_AOS,train,T23,AOS,False,주말에 출입문을 경비원만 개방할 수 있다.,3,y,False,3,y,False,False
+T22_OAS,train,T22,OAS,False,임시 권한을 긴급 상황에 한해 보안책임자는 부여한다.,2,y,False,2,y,False,False
+T12_SAO,train,T12,SAO,True,감사팀은 무작위로 출입 기록을 추출한다.,5,n,True,5,n,True,True
+T21_OSA,train,T21,OSA,False,유출 사실을 담당자가 고객에게 통보한다.,4,n,True,2,y,False,False
+T15_SOA,train,T15,SOA,False,보안팀은 피싱 메일 대응 교육을 매 분기 진행한다.,5,n,True,4,n,True,True
+B06_ASO,test,B06,ASO,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.,5,n,True,5,n,True,True
+T11_OAS,train,T11,OAS,False,분실된 노트북의 데이터를 원격으로 관리자는 삭제할 수 있다.,2,y,False,2,y,False,False
+T03_OSA,train,T03,OSA,False,시스템 로그를 서버 관리자는 매일 아침 확인한다.,2,y,False,2,y,False,False
+T09_ASO,train,T09,ASO,False,계약 체결 전에 법무팀은 비밀유지 조항을 검토한다.,5,n,True,5,n,True,True
+H02_AOS,test,H02,AOS,False,지난주에 어제 퇴사한 직원의 노트북을 보안팀이 회수했다.,2,y,False,2,n,False,False
+B08_SOA,test,B08,SOA,False,개발팀은 소스 코드를 암호화된 채널로 전송한다.,5,n,True,5,n,True,True
+T13_AOS,train,T13,AOS,False,계약 종료 후 제공받은 자료를 협력사는 반납해야 한다.,3,y,False,3,y,False,False
+B11_SOA,test,B11,SOA,False,관리자는 직원 노트북을 매월 첫째 주에 무작위로 점검한다.,5,n,True,4,n,True,True
+T19_AO,train,T19,AO,False,사내망에서만 이 자료는 열람할 수 있다.,4,n,True,5,n,True,True
+B09_OSA,test,B09,OSA,False,내부 문서를 외부 협력사는 사전 승인 없이 복사할 수 없다.,2,y,False,2,y,False,False
+T10_ASO,train,T10,ASO,False,야간에 운영팀은 보안 패치를 일괄 적용한다.,5,n,True,5,n,True,True
+T14_SAO,train,T14,SAO,True,연구원은 실험실 밖으로 시제품을 반출할 수 없다.,5,n,True,5,n,True,True
+T06_OSA,train,T06,OSA,False,취약점 점검 결과를 보안 담당자는 외부 감사 전에 정리한다.,2,y,False,2,y,False,False
+T02_OSA,train,T02,OSA,False,보안 서약서를 신규 입사자는 입사 첫 주에 제출한다.,2,y,False,2,y,False,False
+T17_SAO,train,T17,SAO,True,비밀번호를 다섯 번 틀리면 시스템은 즉시 계정을 잠근다.,5,n,True,5,n,True,True
+B04_SOA,test,B04,SOA,False,모든 사용자는 비밀번호를 90일마다 변경해야 한다.,5,n,True,5,n,True,True
+B11_AOS,test,B11,AOS,False,매월 첫째 주에 직원 노트북을 관리자는 무작위로 점검한다.,2,y,False,2,y,False,False
+T07_OAS,train,T07,OAS,False,화면 공유 기능을 회의실에서 직원들은 사용할 수 있다.,2,y,False,2,y,False,False
+T24_AOS,train,T24,AOS,False,지난달에 작년에 입사한 직원의 계정을 보안팀이 점검했다.,2,y,False,3,y,False,False
+B04_ASO,test,B04,ASO,False,90일마다 모든 사용자는 비밀번호를 변경해야 한다.,5,n,True,5,n,True,True
+B09_SOA,test,B09,SOA,False,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.,5,n,True,5,n,True,True
+B03_OAS,test,B03,OAS,False,침해 사고의 원인을 매우 신속하게 보안팀은 분석한다.,1,y,False,2,y,False,False
+T12_ASO,train,T12,ASO,False,무작위로 감사팀은 출입 기록을 추출한다.,3,y,False,2,y,False,False
+H06_OAS,test,H06,OAS,False,개인 휴대폰을 서버실에 관리자만 반입할 수 있다.,2,y,False,3,y,False,False
+T14_OSA,train,T14,OSA,False,시제품을 연구원은 실험실 밖으로 반출할 수 없다.,2,y,False,2,y,False,False
+T05_SAO,train,T05,SAO,True,방화벽은 자동으로 의심스러운 접속을 차단한다.,5,n,True,5,n,True,True
+H03_ASO,test,H03,ASO,False,출입 시에 협력사 직원도 방문증을 패용해야 한다.,5,n,True,4,n,True,True
+T08_SOA,train,T08,SOA,False,시스템은 사용자 세션을 30분마다 갱신한다.,5,n,True,5,n,True,True
+T23_SAO,train,T23,SAO,True,경비원만 주말에 출입문을 개방할 수 있다.,5,n,True,5,n,True,True
+H02_OSA,test,H02,OSA,False,어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다.,2,y,False,2,n,False,False
+T06_SAO,train,T06,SAO,True,보안 담당자는 외부 감사 전에 취약점 점검 결과를 정리한다.,5,n,True,5,n,True,True
+T15_SAO,train,T15,SAO,True,보안팀은 매 분기 피싱 메일 대응 교육을 진행한다.,5,n,True,5,n,True,True
+T13_SAO,train,T13,SAO,True,협력사는 계약 종료 후 제공받은 자료를 반납해야 한다.,5,n,True,5,n,True,True
+B12_AOS,test,B12,AOS,False,장애가 발생하면 즉시 예비 서버를 운영팀은 가동한다.,2,y,False,2,y,False,False
+B10_ASO,test,B10,ASO,False,공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.,3,y,False,3,y,False,False
+T22_SOA,train,T22,SOA,False,보안책임자는 임시 권한을 긴급 상황에 한해 부여한다.,4,n,True,4,n,True,True
+T21_AOS,train,T21,AOS,False,고객에게 유출 사실을 담당자가 통보한다.,3,y,False,2,y,False,False
+T03_SAO,train,T03,SAO,True,서버 관리자는 매일 아침 시스템 로그를 확인한다.,5,n,True,5,n,True,True
+H05_SAO,test,H05,SAO,False,회사는 원격 근무자에 한해 VPN 계정을 발급한다.,5,n,True,5,n,True,True
+H04_OAS,test,H04,OAS,False,처리 결과를 고객에게 담당자가 통지한다.,3,y,False,2,y,False,False
+B01_OAS,test,B01,OAS,False,접근 권한 목록을 매주 금요일에 관리자는 검토한다.,2,y,False,2,y,False,False
+T04_SAO,train,T04,SAO,True,각 부서장은 월말마다 부서원의 접근 권한을 재검토한다.,5,n,True,5,n,True,True
+B05_OAS,test,B05,OAS,False,다중 인증 코드를 로그인 화면에서 시스템은 요구한다.,2,y,False,2,y,False,False
+B08_OSA,test,B08,OSA,False,소스 코드를 개발팀은 암호화된 채널로 전송한다.,2,y,False,2,y,False,False
+B06_OAS,test,B06,OAS,False,해당 직원의 계정을 퇴사 당일에 인사팀은 비활성화한다.,2,y,False,2,y,False,False
+T20_ASO,train,T20,ASO,False,배포 전에 개발자도 코드 검토를 받아야 한다.,5,n,True,5,n,True,True
+B15_OS,test,B15,OS,False,"원칙적으로, 보안 교육을 모든 직원은 이수해야 한다.",2,y,False,2,y,False,False
+T10_SAO,train,T10,SAO,True,운영팀은 야간에 보안 패치를 일괄 적용한다.,5,n,True,5,n,True,True
+T02_SAO,train,T02,SAO,True,신규 입사자는 입사 첫 주에 보안 서약서를 제출한다.,5,n,True,5,n,True,True
+B07_SAO,test,B07,SAO,True,감사 담당자는 분기별로 개인정보 처리 기록을 점검한다.,5,n,True,5,n,True,True
+T11_ASO,train,T11,ASO,False,원격으로 관리자는 분실된 노트북의 데이터를 삭제할 수 있다.,3,y,False,3,y,False,False
+B09_OAS,test,B09,OAS,False,내부 문서를 사전 승인 없이 외부 협력사는 복사할 수 없다.,2,y,False,2,y,False,False
+H05_ASO,test,H05,ASO,True,원격 근무자에 한해 회사는 VPN 계정을 발급한다.,4,n,True,5,n,True,True
+T12_SOA,train,T12,SOA,False,감사팀은 출입 기록을 무작위로 추출한다.,5,n,True,5,n,True,True
+T23_OAS,train,T23,OAS,False,출입문을 주말에 경비원만 개방할 수 있다.,3,y,False,3,y,False,False
+T16_AOS,train,T16,AOS,False,별도 건물에 복제본을 백업 시스템은 보관한다.,1,y,False,2,y,False,False
+T01_AOS,train,T01,AOS,False,매년 상반기에 모의 해킹 훈련을 정보보호팀은 실시한다.,2,y,False,2,y,False,False
+B08_OAS,test,B08,OAS,False,소스 코드를 암호화된 채널로 개발팀은 전송한다.,2,y,False,2,y,False,False
+B01_OSA,test,B01,OSA,False,접근 권한 목록을 관리자는 매주 금요일에 검토한다.,2,y,False,3,y,False,False
+T20_AOS,train,T20,AOS,False,배포 전에 코드 검토를 개발자도 받아야 한다.,3,y,False,3,y,False,False
+T11_OSA,train,T11,OSA,False,분실된 노트북의 데이터를 관리자는 원격으로 삭제할 수 있다.,3,y,False,2,y,False,False
+T15_OSA,train,T15,OSA,False,피싱 메일 대응 교육을 보안팀은 매 분기 진행한다.,3,y,False,2,y,False,False
+T10_OAS,train,T10,OAS,False,보안 패치를 야간에 운영팀은 일괄 적용한다.,2,y,False,2,y,False,False
+T17_OAS,train,T17,OAS,False,비밀번호를 다섯 번 틀리면 계정을 즉시 시스템은 잠근다.,1,y,False,2,y,False,False
+T24_SOA,train,T24,SOA,False,보안팀이 작년에 입사한 직원의 계정을 지난달에 점검했다.,4,n,True,4,n,True,True
+B05_AOS,test,B05,AOS,False,로그인 화면에서 다중 인증 코드를 시스템은 요구한다.,2,y,False,2,y,False,False
+B03_SAO,test,B03,SAO,True,보안팀은 매우 신속하게 침해 사고의 원인을 분석한다.,4,n,True,4,n,True,True
+B11_OSA,test,B11,OSA,False,직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다.,3,y,False,2,y,False,False
+T06_SOA,train,T06,SOA,False,보안 담당자는 취약점 점검 결과를 외부 감사 전에 정리한다.,5,n,True,4,n,True,True
+B02_SOA,test,B02,SOA,False,백업 서버는 전체 데이터를 매일 새벽 3시에 복제한다.,4,n,True,4,n,True,True
+T05_ASO,train,T05,ASO,False,자동으로 방화벽은 의심스러운 접속을 차단한다.,3,y,False,2,y,False,False
+T14_SOA,train,T14,SOA,False,연구원은 시제품을 실험실 밖으로 반출할 수 없다.,5,n,True,5,n,True,True
+B10_SAO,test,B10,SAO,True,보안 담당자는 공용 모니터에 기밀 자료를 표시하지 않는다.,5,n,True,5,n,True,True
+T22_ASO,train,T22,ASO,True,긴급 상황에 한해 보안책임자는 임시 권한을 부여한다.,5,n,True,5,n,True,True
+B04_SAO,test,B04,SAO,True,모든 사용자는 90일마다 비밀번호를 변경해야 한다.,5,n,True,5,n,True,True
+H03_SOA,test,H03,SOA,False,협력사 직원도 방문증을 출입 시에 패용해야 한다.,4,n,True,4,n,True,True
+B12_SOA,test,B12,SOA,False,장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다.,5,n,True,5,n,True,True
+B14_S,test,B14,S,True,접속 기록은 1년간 보관된다.,5,n,True,5,n,True,True
+T09_OAS,train,T09,OAS,False,비밀유지 조항을 계약 체결 전에 법무팀은 검토한다.,2,y,False,2,y,False,False
+T13_OAS,train,T13,OAS,False,제공받은 자료를 계약 종료 후 협력사는 반납해야 한다.,2,y,False,2,y,False,False
+H04_OSA,test,H04,OSA,False,처리 결과를 담당자가 고객에게 통지한다.,3,y,False,2,y,False,False
+T02_SOA,train,T02,SOA,False,신규 입사자는 보안 서약서를 입사 첫 주에 제출한다.,4,n,True,4,n,True,True
+H02_OAS,test,H02,OAS,False,어제 퇴사한 직원의 노트북을 지난주에 보안팀이 회수했다.,2,y,False,1,y,False,False
+T03_SOA,train,T03,SOA,False,서버 관리자는 시스템 로그를 매일 아침 확인한다.,5,n,True,5,n,True,True
+B07_OSA,test,B07,OSA,False,개인정보 처리 기록을 감사 담당자는 분기별로 점검한다.,2,y,False,2,y,False,False
+T07_OSA,train,T07,OSA,False,화면 공유 기능을 직원들은 회의실에서 사용할 수 있다.,3,y,False,2,y,False,False
+B06_AOS,test,B06,AOS,False,퇴사 당일에 해당 직원의 계정을 인사팀은 비활성화한다.,2,y,False,2,y,False,False
+T08_SAO,train,T08,SAO,True,시스템은 30분마다 사용자 세션을 갱신한다.,5,n,True,5,n,True,True
+H03_OSA,test,H03,OSA,False,방문증을 협력사 직원도 출입 시에 패용해야 한다.,2,y,False,3,y,False,False
+T04_OSA,train,T04,OSA,False,부서원의 접근 권한을 각 부서장은 월말마다 재검토한다.,2,y,False,2,y,False,False
+T01_SAO,train,T01,SAO,True,정보보호팀은 매년 상반기에 모의 해킹 훈련을 실시한다.,5,n,True,5,n,True,True
+T20_OAS,train,T20,OAS,False,코드 검토를 배포 전에 개발자도 받아야 한다.,2,y,False,2,y,False,False
+T03_ASO,train,T03,ASO,False,매일 아침 서버 관리자는 시스템 로그를 확인한다.,4,n,True,5,n,True,True
+B09_ASO,test,B09,ASO,False,사전 승인 없이 외부 협력사는 내부 문서를 복사할 수 없다.,4,n,True,5,n,True,True
+B02_SAO,test,B02,SAO,True,백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다.,5,n,True,5,n,True,True
+B12_OSA,test,B12,OSA,False,장애가 발생하면 예비 서버를 운영팀은 즉시 가동한다.,2,y,False,2,y,False,False
+B11_ASO,test,B11,ASO,False,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.,4,n,True,5,n,True,True
+B06_OSA,test,B06,OSA,False,해당 직원의 계정을 인사팀은 퇴사 당일에 비활성화한다.,2,y,False,2,y,False,False
+T17_OSA,train,T17,OSA,False,비밀번호를 다섯 번 틀리면 계정을 시스템은 즉시 잠근다.,2,y,False,2,y,False,False
+H01_AO,test,H01,AO,False,외부 메신저로 이 문서는 공유하지 않는다.,4,n,True,3,y,False,False
+T22_SAO,train,T22,SAO,False,보안책임자는 긴급 상황에 한해 임시 권한을 부여한다.,5,n,True,5,n,True,True
+H04_AOS,test,H04,AOS,False,고객에게 처리 결과를 담당자가 통지한다.,2,y,False,2,y,False,False
+T16_SAO,train,T16,SAO,True,백업 시스템은 별도 건물에 복제본을 보관한다.,5,n,True,5,n,True,True
+H06_SOA,test,H06,SOA,False,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.,5,n,True,5,n,True,True
+B03_ASO,test,B03,ASO,False,매우 신속하게 보안팀은 침해 사고의 원인을 분석한다.,3,y,False,3,y,False,False
+T13_SOA,train,T13,SOA,False,협력사는 제공받은 자료를 계약 종료 후 반납해야 한다.,5,n,True,5,n,True,True
+T11_SOA,train,T11,SOA,False,관리자는 분실된 노트북의 데이터를 원격으로 삭제할 수 있다.,5,n,True,5,n,True,True
+T15_AOS,train,T15,AOS,False,매 분기 피싱 메일 대응 교육을 보안팀은 진행한다.,2,y,False,2,y,False,False
+B10_SOA,test,B10,SOA,False,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.,5,n,True,5,n,True,True
+B05_SAO,test,B05,SAO,True,시스템은 로그인 화면에서 다중 인증 코드를 요구한다.,5,n,True,5,n,True,True
+T06_ASO,train,T06,ASO,False,외부 감사 전에 보안 담당자는 취약점 점검 결과를 정리한다.,4,n,True,5,n,True,True
+T18_OS,train,T18,OS,False,"또한, 출입 기록을 모든 방문객은 남겨야 한다.",2,y,False,2,y,False,False
+T23_SOA,train,T23,SOA,False,경비원만 출입문을 주말에 개방할 수 있다.,4,n,True,4,n,True,True
+B04_OAS,test,B04,OAS,False,비밀번호를 90일마다 모든 사용자는 변경해야 한다.,2,y,False,2,y,False,False
+T08_ASO,train,T08,ASO,False,30분마다 시스템은 사용자 세션을 갱신한다.,4,n,True,5,n,True,True
+T24_SAO,train,T24,SAO,True,보안팀이 지난달에 작년에 입사한 직원의 계정을 점검했다.,4,n,True,4,n,True,True
+T09_OSA,train,T09,OSA,False,비밀유지 조항을 법무팀은 계약 체결 전에 검토한다.,2,y,False,3,y,False,False
+H05_SOA,test,H05,SOA,False,회사는 VPN 계정을 원격 근무자에 한해 발급한다.,4,n,True,4,n,True,True
+T05_SOA,train,T05,SOA,False,방화벽은 의심스러운 접속을 자동으로 차단한다.,5,n,True,5,n,True,True
+T14_AOS,train,T14,AOS,False,실험실 밖으로 시제품을 연구원은 반출할 수 없다.,2,y,False,2,y,False,False
+T07_SAO,train,T07,SAO,True,직원들은 회의실에서 화면 공유 기능을 사용할 수 있다.,5,n,True,5,n,True,True
+T21_OAS,train,T21,OAS,False,유출 사실을 고객에게 담당자가 통보한다.,2,y,False,3,y,False,False
+T10_AOS,train,T10,AOS,False,야간에 보안 패치를 운영팀은 일괄 적용한다.,2,y,False,2,y,False,False
+B07_ASO,test,B07,ASO,False,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.,4,n,True,5,n,True,True

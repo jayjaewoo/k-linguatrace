@@ -1,0 +1,15 @@
+{
+  "key": "K-LinguaTrace-demo-key-2026",
+  "payload_bits": 12,
+  "recipient_id_bits": 8,
+  "crc": "CRC-4 (x^4+x+1), 초기값 0",
+  "llm_order_threshold": {"min_naturalness": 4, "min_meaning": 4, "forbid_role_changed": true},
+  "configs": {
+    "C1_K4_LLM_r100": {"alphabet": "K4", "llm_filter": true,  "carrier_rate": 1.0},
+    "C2_K4_noLLM_r100": {"alphabet": "K4", "llm_filter": false, "carrier_rate": 1.0},
+    "C3_K2_LLM_r100": {"alphabet": "K2", "llm_filter": true,  "carrier_rate": 1.0},
+    "C4_K4_LLM_r60":  {"alphabet": "K4", "llm_filter": true,  "carrier_rate": 0.6}
+  },
+  "main_config": "C1_K4_LLM_r100",
+  "seed": 2026
+}

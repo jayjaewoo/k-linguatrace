@@ -1,0 +1,111 @@
+﻿sentence_id,pattern,order,text,in_K2,in_K4,is_original
+B01,P3,SAO,관리자는 매주 금요일에 접근 권한 목록을 검토한다.,True,True,True
+B01,P3,ASO,매주 금요일에 관리자는 접근 권한 목록을 검토한다.,True,True,False
+B01,P3,SOA,관리자는 접근 권한 목록을 매주 금요일에 검토한다.,False,True,False
+B01,P3,OSA,접근 권한 목록을 관리자는 매주 금요일에 검토한다.,False,True,False
+B01,P3,OAS,접근 권한 목록을 매주 금요일에 관리자는 검토한다.,False,False,False
+B01,P3,AOS,매주 금요일에 접근 권한 목록을 관리자는 검토한다.,False,False,False
+B02,P3,SAO,백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다.,True,True,True
+B02,P3,ASO,매일 새벽 3시에 백업 서버는 전체 데이터를 복제한다.,True,True,False
+B02,P3,SOA,백업 서버는 전체 데이터를 매일 새벽 3시에 복제한다.,False,True,False
+B02,P3,OSA,전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다.,False,True,False
+B02,P3,OAS,전체 데이터를 매일 새벽 3시에 백업 서버는 복제한다.,False,False,False
+B02,P3,AOS,매일 새벽 3시에 전체 데이터를 백업 서버는 복제한다.,False,False,False
+B03,P3,SAO,보안팀은 매우 신속하게 침해 사고의 원인을 분석한다.,True,True,True
+B03,P3,ASO,매우 신속하게 보안팀은 침해 사고의 원인을 분석한다.,True,True,False
+B03,P3,SOA,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.,False,True,False
+B03,P3,OSA,침해 사고의 원인을 보안팀은 매우 신속하게 분석한다.,False,True,False
+B03,P3,OAS,침해 사고의 원인을 매우 신속하게 보안팀은 분석한다.,False,False,False
+B03,P3,AOS,매우 신속하게 침해 사고의 원인을 보안팀은 분석한다.,False,False,False
+B04,P3,SAO,모든 사용자는 90일마다 비밀번호를 변경해야 한다.,True,True,True
+B04,P3,ASO,90일마다 모든 사용자는 비밀번호를 변경해야 한다.,True,True,False
+B04,P3,SOA,모든 사용자는 비밀번호를 90일마다 변경해야 한다.,False,True,False
+B04,P3,OSA,비밀번호를 모든 사용자는 90일마다 변경해야 한다.,False,True,False
+B04,P3,OAS,비밀번호를 90일마다 모든 사용자는 변경해야 한다.,False,False,False
+B04,P3,AOS,90일마다 비밀번호를 모든 사용자는 변경해야 한다.,False,False,False
+B05,P3,SAO,시스템은 로그인 화면에서 다중 인증 코드를 요구한다.,True,True,True
+B05,P3,ASO,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.,True,True,False
+B05,P3,SOA,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.,False,True,False
+B05,P3,OSA,다중 인증 코드를 시스템은 로그인 화면에서 요구한다.,False,True,False
+B05,P3,OAS,다중 인증 코드를 로그인 화면에서 시스템은 요구한다.,False,False,False
+B05,P3,AOS,로그인 화면에서 다중 인증 코드를 시스템은 요구한다.,False,False,False
+B06,P3,SAO,인사팀은 퇴사 당일에 해당 직원의 계정을 비활성화한다.,True,True,True
+B06,P3,ASO,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.,True,True,False
+B06,P3,SOA,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.,False,True,False
+B06,P3,OSA,해당 직원의 계정을 인사팀은 퇴사 당일에 비활성화한다.,False,True,False
+B06,P3,OAS,해당 직원의 계정을 퇴사 당일에 인사팀은 비활성화한다.,False,False,False
+B06,P3,AOS,퇴사 당일에 해당 직원의 계정을 인사팀은 비활성화한다.,False,False,False
+B07,P3,SAO,감사 담당자는 분기별로 개인정보 처리 기록을 점검한다.,True,True,True
+B07,P3,ASO,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.,True,True,False
+B07,P3,SOA,감사 담당자는 개인정보 처리 기록을 분기별로 점검한다.,False,True,False
+B07,P3,OSA,개인정보 처리 기록을 감사 담당자는 분기별로 점검한다.,False,True,False
+B07,P3,OAS,개인정보 처리 기록을 분기별로 감사 담당자는 점검한다.,False,False,False
+B07,P3,AOS,분기별로 개인정보 처리 기록을 감사 담당자는 점검한다.,False,False,False
+B08,P3,SAO,개발팀은 암호화된 채널로 소스 코드를 전송한다.,True,True,True
+B08,P3,ASO,암호화된 채널로 개발팀은 소스 코드를 전송한다.,True,True,False
+B08,P3,SOA,개발팀은 소스 코드를 암호화된 채널로 전송한다.,False,True,False
+B08,P3,OSA,소스 코드를 개발팀은 암호화된 채널로 전송한다.,False,True,False
+B08,P3,OAS,소스 코드를 암호화된 채널로 개발팀은 전송한다.,False,False,False
+B08,P3,AOS,암호화된 채널로 소스 코드를 개발팀은 전송한다.,False,False,False
+B09,P3,SAO,외부 협력사는 사전 승인 없이 내부 문서를 복사할 수 없다.,True,True,True
+B09,P3,ASO,사전 승인 없이 외부 협력사는 내부 문서를 복사할 수 없다.,True,True,False
+B09,P3,SOA,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.,False,True,False
+B09,P3,OSA,내부 문서를 외부 협력사는 사전 승인 없이 복사할 수 없다.,False,True,False
+B09,P3,OAS,내부 문서를 사전 승인 없이 외부 협력사는 복사할 수 없다.,False,False,False
+B09,P3,AOS,사전 승인 없이 내부 문서를 외부 협력사는 복사할 수 없다.,False,False,False
+B10,P3,SAO,보안 담당자는 공용 모니터에 기밀 자료를 표시하지 않는다.,True,True,True
+B10,P3,ASO,공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.,True,True,False
+B10,P3,SOA,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.,False,True,False
+B10,P3,OSA,기밀 자료를 보안 담당자는 공용 모니터에 표시하지 않는다.,False,True,False
+B10,P3,OAS,기밀 자료를 공용 모니터에 보안 담당자는 표시하지 않는다.,False,False,False
+B10,P3,AOS,공용 모니터에 기밀 자료를 보안 담당자는 표시하지 않는다.,False,False,False
+B11,P3,SAO,관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다.,True,True,True
+B11,P3,ASO,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.,True,True,False
+B11,P3,SOA,관리자는 직원 노트북을 매월 첫째 주에 무작위로 점검한다.,False,True,False
+B11,P3,OSA,직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다.,False,True,False
+B11,P3,OAS,직원 노트북을 매월 첫째 주에 관리자는 무작위로 점검한다.,False,False,False
+B11,P3,AOS,매월 첫째 주에 직원 노트북을 관리자는 무작위로 점검한다.,False,False,False
+B12,P3,SAO,장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다.,True,True,True
+B12,P3,ASO,장애가 발생하면 즉시 운영팀은 예비 서버를 가동한다.,True,True,False
+B12,P3,SOA,장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다.,False,True,False
+B12,P3,OSA,장애가 발생하면 예비 서버를 운영팀은 즉시 가동한다.,False,True,False
+B12,P3,OAS,장애가 발생하면 예비 서버를 즉시 운영팀은 가동한다.,False,False,False
+B12,P3,AOS,장애가 발생하면 즉시 예비 서버를 운영팀은 가동한다.,False,False,False
+B13,P2,OS,그러나 관리자 권한을 임시 계정은 가질 수 없다.,False,True,False
+B13,P2,SO,그러나 임시 계정은 관리자 권한을 가질 수 없다.,False,True,True
+B14,P0,S,접속 기록은 1년간 보관된다.,False,False,True
+B15,P2,OS,"원칙적으로, 보안 교육을 모든 직원은 이수해야 한다.",False,True,False
+B15,P2,SO,"원칙적으로, 모든 직원은 보안 교육을 이수해야 한다.",False,True,True
+B16,P0,S,주말에는 외부 원격 접속이 차단된다.,False,False,True
+H01,P2,AO,외부 메신저로 이 문서는 공유하지 않는다.,True,True,False
+H01,P2,OA,이 문서는 외부 메신저로 공유하지 않는다.,True,True,True
+H02,P3,SAO,보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다.,True,True,True
+H02,P3,ASO,지난주에 보안팀이 어제 퇴사한 직원의 노트북을 회수했다.,True,True,False
+H02,P3,SOA,보안팀이 어제 퇴사한 직원의 노트북을 지난주에 회수했다.,False,True,False
+H02,P3,OSA,어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다.,False,True,False
+H02,P3,OAS,어제 퇴사한 직원의 노트북을 지난주에 보안팀이 회수했다.,False,False,False
+H02,P3,AOS,지난주에 어제 퇴사한 직원의 노트북을 보안팀이 회수했다.,False,False,False
+H03,P3,SAO,협력사 직원도 출입 시에 방문증을 패용해야 한다.,True,True,True
+H03,P3,ASO,출입 시에 협력사 직원도 방문증을 패용해야 한다.,True,True,False
+H03,P3,SOA,협력사 직원도 방문증을 출입 시에 패용해야 한다.,False,True,False
+H03,P3,OSA,방문증을 협력사 직원도 출입 시에 패용해야 한다.,False,True,False
+H03,P3,OAS,방문증을 출입 시에 협력사 직원도 패용해야 한다.,False,False,False
+H03,P3,AOS,출입 시에 방문증을 협력사 직원도 패용해야 한다.,False,False,False
+H04,P3,SAO,담당자가 고객에게 처리 결과를 통지한다.,True,True,True
+H04,P3,ASO,고객에게 담당자가 처리 결과를 통지한다.,True,True,False
+H04,P3,SOA,담당자가 처리 결과를 고객에게 통지한다.,False,True,False
+H04,P3,OSA,처리 결과를 담당자가 고객에게 통지한다.,False,True,False
+H04,P3,OAS,처리 결과를 고객에게 담당자가 통지한다.,False,False,False
+H04,P3,AOS,고객에게 처리 결과를 담당자가 통지한다.,False,False,False
+H05,P3,SAO,회사는 원격 근무자에 한해 VPN 계정을 발급한다.,True,True,False
+H05,P3,ASO,원격 근무자에 한해 회사는 VPN 계정을 발급한다.,True,True,True
+H05,P3,SOA,회사는 VPN 계정을 원격 근무자에 한해 발급한다.,False,True,False
+H05,P3,OSA,VPN 계정을 회사는 원격 근무자에 한해 발급한다.,False,True,False
+H05,P3,OAS,VPN 계정을 원격 근무자에 한해 회사는 발급한다.,False,False,False
+H05,P3,AOS,원격 근무자에 한해 VPN 계정을 회사는 발급한다.,False,False,False
+H06,P3,SAO,관리자만 서버실에 개인 휴대폰을 반입할 수 있다.,True,True,True
+H06,P3,ASO,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.,True,True,False
+H06,P3,SOA,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.,False,True,False
+H06,P3,OSA,개인 휴대폰을 관리자만 서버실에 반입할 수 있다.,False,True,False
+H06,P3,OAS,개인 휴대폰을 서버실에 관리자만 반입할 수 있다.,False,False,False
+H06,P3,AOS,서버실에 개인 휴대폰을 관리자만 반입할 수 있다.,False,False,False

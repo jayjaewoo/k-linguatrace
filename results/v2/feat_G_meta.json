@@ -1,0 +1,15 @@
+{
+ "family": "G",
+ "model": "GM",
+ "model_dir": "gemma-2-9b-it-int4-ov",
+ "variants": 200,
+ "score_calls": 132,
+ "score_retry": 0,
+ "score_fail": 0,
+ "pair_calls": 400,
+ "pair_retry": 391,
+ "pair_fail": 17,
+ "variants_missing_scores": 0,
+ "variants_missing_pair": 1,
+ "seconds": 0.8
+}

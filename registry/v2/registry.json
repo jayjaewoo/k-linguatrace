@@ -1,0 +1,60 @@
+{
+ "document_id": "DOC-001",
+ "key_id": "fe4e51f5",
+ "note": "원문·후보 목록 없음. 토큰과 실제 신원의 연결은 별도 보호 저장소에 있다고 가정.",
+ "configs": [
+  "C0",
+  "C1a",
+  "C1b",
+  "C1",
+  "C1-Q",
+  "C1-K",
+  "C1-G",
+  "C3",
+  "C4"
+ ],
+ "skipped_configs": [],
+ "recipients": [
+  {
+   "token": "USER-A",
+   "id": 62,
+   "payload": "001111101110",
+   "issued": "2026-12-08T15:20:18"
+  },
+  {
+   "token": "USER-B",
+   "id": 38,
+   "payload": "001001100000",
+   "issued": "2026-12-08T15:20:18"
+  },
+  {
+   "token": "USER-C",
+   "id": 214,
+   "payload": "110101100110",
+   "issued": "2026-12-08T15:20:18"
+  }
+ ],
+ "simple_recipients": [
+  {
+   "token": "SIMPLE-1",
+   "id": 1,
+   "payload": "000000010000",
+   "issued": "2026-12-08T15:20:18",
+   "config": "C1"
+  },
+  {
+   "token": "SIMPLE-2",
+   "id": 2,
+   "payload": "000000100000",
+   "issued": "2026-12-08T15:20:18",
+   "config": "C1"
+  },
+  {
+   "token": "SIMPLE-3",
+   "id": 3,
+   "payload": "000000110000",
+   "issued": "2026-12-08T15:20:18",
+   "config": "C1"
+  }
+ ]
+}

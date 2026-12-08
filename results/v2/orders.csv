@@ -1,0 +1,247 @@
+﻿set,sentence_id,pattern,order,text,in_K2,in_K4,is_original
+train,T01,P3,SAO,정보보호팀은 매년 상반기에 모의 해킹 훈련을 실시한다.,True,True,True
+train,T01,P3,ASO,매년 상반기에 정보보호팀은 모의 해킹 훈련을 실시한다.,True,True,False
+train,T01,P3,SOA,정보보호팀은 모의 해킹 훈련을 매년 상반기에 실시한다.,False,True,False
+train,T01,P3,OSA,모의 해킹 훈련을 정보보호팀은 매년 상반기에 실시한다.,False,True,False
+train,T01,P3,OAS,모의 해킹 훈련을 매년 상반기에 정보보호팀은 실시한다.,False,False,False
+train,T01,P3,AOS,매년 상반기에 모의 해킹 훈련을 정보보호팀은 실시한다.,False,False,False
+train,T02,P3,SAO,신규 입사자는 입사 첫 주에 보안 서약서를 제출한다.,True,True,True
+train,T02,P3,ASO,입사 첫 주에 신규 입사자는 보안 서약서를 제출한다.,True,True,False
+train,T02,P3,SOA,신규 입사자는 보안 서약서를 입사 첫 주에 제출한다.,False,True,False
+train,T02,P3,OSA,보안 서약서를 신규 입사자는 입사 첫 주에 제출한다.,False,True,False
+train,T02,P3,OAS,보안 서약서를 입사 첫 주에 신규 입사자는 제출한다.,False,False,False
+train,T02,P3,AOS,입사 첫 주에 보안 서약서를 신규 입사자는 제출한다.,False,False,False
+train,T03,P3,SAO,서버 관리자는 매일 아침 시스템 로그를 확인한다.,True,True,True
+train,T03,P3,ASO,매일 아침 서버 관리자는 시스템 로그를 확인한다.,True,True,False
+train,T03,P3,SOA,서버 관리자는 시스템 로그를 매일 아침 확인한다.,False,True,False
+train,T03,P3,OSA,시스템 로그를 서버 관리자는 매일 아침 확인한다.,False,True,False
+train,T03,P3,OAS,시스템 로그를 매일 아침 서버 관리자는 확인한다.,False,False,False
+train,T03,P3,AOS,매일 아침 시스템 로그를 서버 관리자는 확인한다.,False,False,False
+train,T04,P3,SAO,각 부서장은 월말마다 부서원의 접근 권한을 재검토한다.,True,True,True
+train,T04,P3,ASO,월말마다 각 부서장은 부서원의 접근 권한을 재검토한다.,True,True,False
+train,T04,P3,SOA,각 부서장은 부서원의 접근 권한을 월말마다 재검토한다.,False,True,False
+train,T04,P3,OSA,부서원의 접근 권한을 각 부서장은 월말마다 재검토한다.,False,True,False
+train,T04,P3,OAS,부서원의 접근 권한을 월말마다 각 부서장은 재검토한다.,False,False,False
+train,T04,P3,AOS,월말마다 부서원의 접근 권한을 각 부서장은 재검토한다.,False,False,False
+train,T05,P3,SAO,방화벽은 자동으로 의심스러운 접속을 차단한다.,True,True,True
+train,T05,P3,ASO,자동으로 방화벽은 의심스러운 접속을 차단한다.,True,True,False
+train,T05,P3,SOA,방화벽은 의심스러운 접속을 자동으로 차단한다.,False,True,False
+train,T05,P3,OSA,의심스러운 접속을 방화벽은 자동으로 차단한다.,False,True,False
+train,T05,P3,OAS,의심스러운 접속을 자동으로 방화벽은 차단한다.,False,False,False
+train,T05,P3,AOS,자동으로 의심스러운 접속을 방화벽은 차단한다.,False,False,False
+train,T06,P3,SAO,보안 담당자는 외부 감사 전에 취약점 점검 결과를 정리한다.,True,True,True
+train,T06,P3,ASO,외부 감사 전에 보안 담당자는 취약점 점검 결과를 정리한다.,True,True,False
+train,T06,P3,SOA,보안 담당자는 취약점 점검 결과를 외부 감사 전에 정리한다.,False,True,False
+train,T06,P3,OSA,취약점 점검 결과를 보안 담당자는 외부 감사 전에 정리한다.,False,True,False
+train,T06,P3,OAS,취약점 점검 결과를 외부 감사 전에 보안 담당자는 정리한다.,False,False,False
+train,T06,P3,AOS,외부 감사 전에 취약점 점검 결과를 보안 담당자는 정리한다.,False,False,False
+train,T07,P3,SAO,직원들은 회의실에서 화면 공유 기능을 사용할 수 있다.,True,True,True
+train,T07,P3,ASO,회의실에서 직원들은 화면 공유 기능을 사용할 수 있다.,True,True,False
+train,T07,P3,SOA,직원들은 화면 공유 기능을 회의실에서 사용할 수 있다.,False,True,False
+train,T07,P3,OSA,화면 공유 기능을 직원들은 회의실에서 사용할 수 있다.,False,True,False
+train,T07,P3,OAS,화면 공유 기능을 회의실에서 직원들은 사용할 수 있다.,False,False,False
+train,T07,P3,AOS,회의실에서 화면 공유 기능을 직원들은 사용할 수 있다.,False,False,False
+train,T08,P3,SAO,시스템은 30분마다 사용자 세션을 갱신한다.,True,True,True
+train,T08,P3,ASO,30분마다 시스템은 사용자 세션을 갱신한다.,True,True,False
+train,T08,P3,SOA,시스템은 사용자 세션을 30분마다 갱신한다.,False,True,False
+train,T08,P3,OSA,사용자 세션을 시스템은 30분마다 갱신한다.,False,True,False
+train,T08,P3,OAS,사용자 세션을 30분마다 시스템은 갱신한다.,False,False,False
+train,T08,P3,AOS,30분마다 사용자 세션을 시스템은 갱신한다.,False,False,False
+train,T09,P3,SAO,법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.,True,True,True
+train,T09,P3,ASO,계약 체결 전에 법무팀은 비밀유지 조항을 검토한다.,True,True,False
+train,T09,P3,SOA,법무팀은 비밀유지 조항을 계약 체결 전에 검토한다.,False,True,False
+train,T09,P3,OSA,비밀유지 조항을 법무팀은 계약 체결 전에 검토한다.,False,True,False
+train,T09,P3,OAS,비밀유지 조항을 계약 체결 전에 법무팀은 검토한다.,False,False,False
+train,T09,P3,AOS,계약 체결 전에 비밀유지 조항을 법무팀은 검토한다.,False,False,False
+train,T10,P3,SAO,운영팀은 야간에 보안 패치를 일괄 적용한다.,True,True,True
+train,T10,P3,ASO,야간에 운영팀은 보안 패치를 일괄 적용한다.,True,True,False
+train,T10,P3,SOA,운영팀은 보안 패치를 야간에 일괄 적용한다.,False,True,False
+train,T10,P3,OSA,보안 패치를 운영팀은 야간에 일괄 적용한다.,False,True,False
+train,T10,P3,OAS,보안 패치를 야간에 운영팀은 일괄 적용한다.,False,False,False
+train,T10,P3,AOS,야간에 보안 패치를 운영팀은 일괄 적용한다.,False,False,False
+train,T11,P3,SAO,관리자는 원격으로 분실된 노트북의 데이터를 삭제할 수 있다.,True,True,True
+train,T11,P3,ASO,원격으로 관리자는 분실된 노트북의 데이터를 삭제할 수 있다.,True,True,False
+train,T11,P3,SOA,관리자는 분실된 노트북의 데이터를 원격으로 삭제할 수 있다.,False,True,False
+train,T11,P3,OSA,분실된 노트북의 데이터를 관리자는 원격으로 삭제할 수 있다.,False,True,False
+train,T11,P3,OAS,분실된 노트북의 데이터를 원격으로 관리자는 삭제할 수 있다.,False,False,False
+train,T11,P3,AOS,원격으로 분실된 노트북의 데이터를 관리자는 삭제할 수 있다.,False,False,False
+train,T12,P3,SAO,감사팀은 무작위로 출입 기록을 추출한다.,True,True,True
+train,T12,P3,ASO,무작위로 감사팀은 출입 기록을 추출한다.,True,True,False
+train,T12,P3,SOA,감사팀은 출입 기록을 무작위로 추출한다.,False,True,False
+train,T12,P3,OSA,출입 기록을 감사팀은 무작위로 추출한다.,False,True,False
+train,T12,P3,OAS,출입 기록을 무작위로 감사팀은 추출한다.,False,False,False
+train,T12,P3,AOS,무작위로 출입 기록을 감사팀은 추출한다.,False,False,False
+train,T13,P3,SAO,협력사는 계약 종료 후 제공받은 자료를 반납해야 한다.,True,True,True
+train,T13,P3,ASO,계약 종료 후 협력사는 제공받은 자료를 반납해야 한다.,True,True,False
+train,T13,P3,SOA,협력사는 제공받은 자료를 계약 종료 후 반납해야 한다.,False,True,False
+train,T13,P3,OSA,제공받은 자료를 협력사는 계약 종료 후 반납해야 한다.,False,True,False
+train,T13,P3,OAS,제공받은 자료를 계약 종료 후 협력사는 반납해야 한다.,False,False,False
+train,T13,P3,AOS,계약 종료 후 제공받은 자료를 협력사는 반납해야 한다.,False,False,False
+train,T14,P3,SAO,연구원은 실험실 밖으로 시제품을 반출할 수 없다.,True,True,True
+train,T14,P3,ASO,실험실 밖으로 연구원은 시제품을 반출할 수 없다.,True,True,False
+train,T14,P3,SOA,연구원은 시제품을 실험실 밖으로 반출할 수 없다.,False,True,False
+train,T14,P3,OSA,시제품을 연구원은 실험실 밖으로 반출할 수 없다.,False,True,False
+train,T14,P3,OAS,시제품을 실험실 밖으로 연구원은 반출할 수 없다.,False,False,False
+train,T14,P3,AOS,실험실 밖으로 시제품을 연구원은 반출할 수 없다.,False,False,False
+train,T15,P3,SAO,보안팀은 매 분기 피싱 메일 대응 교육을 진행한다.,True,True,True
+train,T15,P3,ASO,매 분기 보안팀은 피싱 메일 대응 교육을 진행한다.,True,True,False
+train,T15,P3,SOA,보안팀은 피싱 메일 대응 교육을 매 분기 진행한다.,False,True,False
+train,T15,P3,OSA,피싱 메일 대응 교육을 보안팀은 매 분기 진행한다.,False,True,False
+train,T15,P3,OAS,피싱 메일 대응 교육을 매 분기 보안팀은 진행한다.,False,False,False
+train,T15,P3,AOS,매 분기 피싱 메일 대응 교육을 보안팀은 진행한다.,False,False,False
+train,T16,P3,SAO,백업 시스템은 별도 건물에 복제본을 보관한다.,True,True,True
+train,T16,P3,ASO,별도 건물에 백업 시스템은 복제본을 보관한다.,True,True,False
+train,T16,P3,SOA,백업 시스템은 복제본을 별도 건물에 보관한다.,False,True,False
+train,T16,P3,OSA,복제본을 백업 시스템은 별도 건물에 보관한다.,False,True,False
+train,T16,P3,OAS,복제본을 별도 건물에 백업 시스템은 보관한다.,False,False,False
+train,T16,P3,AOS,별도 건물에 복제본을 백업 시스템은 보관한다.,False,False,False
+train,T17,P3,SAO,비밀번호를 다섯 번 틀리면 시스템은 즉시 계정을 잠근다.,True,True,True
+train,T17,P3,ASO,비밀번호를 다섯 번 틀리면 즉시 시스템은 계정을 잠근다.,True,True,False
+train,T17,P3,SOA,비밀번호를 다섯 번 틀리면 시스템은 계정을 즉시 잠근다.,False,True,False
+train,T17,P3,OSA,비밀번호를 다섯 번 틀리면 계정을 시스템은 즉시 잠근다.,False,True,False
+train,T17,P3,OAS,비밀번호를 다섯 번 틀리면 계정을 즉시 시스템은 잠근다.,False,False,False
+train,T17,P3,AOS,비밀번호를 다섯 번 틀리면 즉시 계정을 시스템은 잠근다.,False,False,False
+train,T18,P2,OS,"또한, 출입 기록을 모든 방문객은 남겨야 한다.",False,True,False
+train,T18,P2,SO,"또한, 모든 방문객은 출입 기록을 남겨야 한다.",False,True,True
+train,T19,P2,AO,사내망에서만 이 자료는 열람할 수 있다.,True,True,False
+train,T19,P2,OA,이 자료는 사내망에서만 열람할 수 있다.,True,True,True
+train,T20,P3,SAO,개발자도 배포 전에 코드 검토를 받아야 한다.,True,True,True
+train,T20,P3,ASO,배포 전에 개발자도 코드 검토를 받아야 한다.,True,True,False
+train,T20,P3,SOA,개발자도 코드 검토를 배포 전에 받아야 한다.,False,True,False
+train,T20,P3,OSA,코드 검토를 개발자도 배포 전에 받아야 한다.,False,True,False
+train,T20,P3,OAS,코드 검토를 배포 전에 개발자도 받아야 한다.,False,False,False
+train,T20,P3,AOS,배포 전에 코드 검토를 개발자도 받아야 한다.,False,False,False
+train,T21,P3,SAO,담당자가 고객에게 유출 사실을 통보한다.,True,True,True
+train,T21,P3,ASO,고객에게 담당자가 유출 사실을 통보한다.,True,True,False
+train,T21,P3,SOA,담당자가 유출 사실을 고객에게 통보한다.,False,True,False
+train,T21,P3,OSA,유출 사실을 담당자가 고객에게 통보한다.,False,True,False
+train,T21,P3,OAS,유출 사실을 고객에게 담당자가 통보한다.,False,False,False
+train,T21,P3,AOS,고객에게 유출 사실을 담당자가 통보한다.,False,False,False
+train,T22,P3,SAO,보안책임자는 긴급 상황에 한해 임시 권한을 부여한다.,True,True,False
+train,T22,P3,ASO,긴급 상황에 한해 보안책임자는 임시 권한을 부여한다.,True,True,True
+train,T22,P3,SOA,보안책임자는 임시 권한을 긴급 상황에 한해 부여한다.,False,True,False
+train,T22,P3,OSA,임시 권한을 보안책임자는 긴급 상황에 한해 부여한다.,False,True,False
+train,T22,P3,OAS,임시 권한을 긴급 상황에 한해 보안책임자는 부여한다.,False,False,False
+train,T22,P3,AOS,긴급 상황에 한해 임시 권한을 보안책임자는 부여한다.,False,False,False
+train,T23,P3,SAO,경비원만 주말에 출입문을 개방할 수 있다.,True,True,True
+train,T23,P3,ASO,주말에 경비원만 출입문을 개방할 수 있다.,True,True,False
+train,T23,P3,SOA,경비원만 출입문을 주말에 개방할 수 있다.,False,True,False
+train,T23,P3,OSA,출입문을 경비원만 주말에 개방할 수 있다.,False,True,False
+train,T23,P3,OAS,출입문을 주말에 경비원만 개방할 수 있다.,False,False,False
+train,T23,P3,AOS,주말에 출입문을 경비원만 개방할 수 있다.,False,False,False
+train,T24,P3,SAO,보안팀이 지난달에 작년에 입사한 직원의 계정을 점검했다.,True,True,True
+train,T24,P3,ASO,지난달에 보안팀이 작년에 입사한 직원의 계정을 점검했다.,True,True,False
+train,T24,P3,SOA,보안팀이 작년에 입사한 직원의 계정을 지난달에 점검했다.,False,True,False
+train,T24,P3,OSA,작년에 입사한 직원의 계정을 보안팀이 지난달에 점검했다.,False,True,False
+train,T24,P3,OAS,작년에 입사한 직원의 계정을 지난달에 보안팀이 점검했다.,False,False,False
+train,T24,P3,AOS,지난달에 작년에 입사한 직원의 계정을 보안팀이 점검했다.,False,False,False
+test,B01,P3,SAO,관리자는 매주 금요일에 접근 권한 목록을 검토한다.,True,True,True
+test,B01,P3,ASO,매주 금요일에 관리자는 접근 권한 목록을 검토한다.,True,True,False
+test,B01,P3,SOA,관리자는 접근 권한 목록을 매주 금요일에 검토한다.,False,True,False
+test,B01,P3,OSA,접근 권한 목록을 관리자는 매주 금요일에 검토한다.,False,True,False
+test,B01,P3,OAS,접근 권한 목록을 매주 금요일에 관리자는 검토한다.,False,False,False
+test,B01,P3,AOS,매주 금요일에 접근 권한 목록을 관리자는 검토한다.,False,False,False
+test,B02,P3,SAO,백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다.,True,True,True
+test,B02,P3,ASO,매일 새벽 3시에 백업 서버는 전체 데이터를 복제한다.,True,True,False
+test,B02,P3,SOA,백업 서버는 전체 데이터를 매일 새벽 3시에 복제한다.,False,True,False
+test,B02,P3,OSA,전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다.,False,True,False
+test,B02,P3,OAS,전체 데이터를 매일 새벽 3시에 백업 서버는 복제한다.,False,False,False
+test,B02,P3,AOS,매일 새벽 3시에 전체 데이터를 백업 서버는 복제한다.,False,False,False
+test,B03,P3,SAO,보안팀은 매우 신속하게 침해 사고의 원인을 분석한다.,True,True,True
+test,B03,P3,ASO,매우 신속하게 보안팀은 침해 사고의 원인을 분석한다.,True,True,False
+test,B03,P3,SOA,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.,False,True,False
+test,B03,P3,OSA,침해 사고의 원인을 보안팀은 매우 신속하게 분석한다.,False,True,False
+test,B03,P3,OAS,침해 사고의 원인을 매우 신속하게 보안팀은 분석한다.,False,False,False
+test,B03,P3,AOS,매우 신속하게 침해 사고의 원인을 보안팀은 분석한다.,False,False,False
+test,B04,P3,SAO,모든 사용자는 90일마다 비밀번호를 변경해야 한다.,True,True,True
+test,B04,P3,ASO,90일마다 모든 사용자는 비밀번호를 변경해야 한다.,True,True,False
+test,B04,P3,SOA,모든 사용자는 비밀번호를 90일마다 변경해야 한다.,False,True,False
+test,B04,P3,OSA,비밀번호를 모든 사용자는 90일마다 변경해야 한다.,False,True,False
+test,B04,P3,OAS,비밀번호를 90일마다 모든 사용자는 변경해야 한다.,False,False,False
+test,B04,P3,AOS,90일마다 비밀번호를 모든 사용자는 변경해야 한다.,False,False,False
+test,B05,P3,SAO,시스템은 로그인 화면에서 다중 인증 코드를 요구한다.,True,True,True
+test,B05,P3,ASO,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.,True,True,False
+test,B05,P3,SOA,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.,False,True,False
+test,B05,P3,OSA,다중 인증 코드를 시스템은 로그인 화면에서 요구한다.,False,True,False
+test,B05,P3,OAS,다중 인증 코드를 로그인 화면에서 시스템은 요구한다.,False,False,False
+test,B05,P3,AOS,로그인 화면에서 다중 인증 코드를 시스템은 요구한다.,False,False,False
+test,B06,P3,SAO,인사팀은 퇴사 당일에 해당 직원의 계정을 비활성화한다.,True,True,True
+test,B06,P3,ASO,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.,True,True,False
+test,B06,P3,SOA,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.,False,True,False
+test,B06,P3,OSA,해당 직원의 계정을 인사팀은 퇴사 당일에 비활성화한다.,False,True,False
+test,B06,P3,OAS,해당 직원의 계정을 퇴사 당일에 인사팀은 비활성화한다.,False,False,False
+test,B06,P3,AOS,퇴사 당일에 해당 직원의 계정을 인사팀은 비활성화한다.,False,False,False
+test,B07,P3,SAO,감사 담당자는 분기별로 개인정보 처리 기록을 점검한다.,True,True,True
+test,B07,P3,ASO,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.,True,True,False
+test,B07,P3,SOA,감사 담당자는 개인정보 처리 기록을 분기별로 점검한다.,False,True,False
+test,B07,P3,OSA,개인정보 처리 기록을 감사 담당자는 분기별로 점검한다.,False,True,False
+test,B07,P3,OAS,개인정보 처리 기록을 분기별로 감사 담당자는 점검한다.,False,False,False
+test,B07,P3,AOS,분기별로 개인정보 처리 기록을 감사 담당자는 점검한다.,False,False,False
+test,B08,P3,SAO,개발팀은 암호화된 채널로 소스 코드를 전송한다.,True,True,True
+test,B08,P3,ASO,암호화된 채널로 개발팀은 소스 코드를 전송한다.,True,True,False
+test,B08,P3,SOA,개발팀은 소스 코드를 암호화된 채널로 전송한다.,False,True,False
+test,B08,P3,OSA,소스 코드를 개발팀은 암호화된 채널로 전송한다.,False,True,False
+test,B08,P3,OAS,소스 코드를 암호화된 채널로 개발팀은 전송한다.,False,False,False
+test,B08,P3,AOS,암호화된 채널로 소스 코드를 개발팀은 전송한다.,False,False,False
+test,B09,P3,SAO,외부 협력사는 사전 승인 없이 내부 문서를 복사할 수 없다.,True,True,True
+test,B09,P3,ASO,사전 승인 없이 외부 협력사는 내부 문서를 복사할 수 없다.,True,True,False
+test,B09,P3,SOA,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.,False,True,False
+test,B09,P3,OSA,내부 문서를 외부 협력사는 사전 승인 없이 복사할 수 없다.,False,True,False
+test,B09,P3,OAS,내부 문서를 사전 승인 없이 외부 협력사는 복사할 수 없다.,False,False,False
+test,B09,P3,AOS,사전 승인 없이 내부 문서를 외부 협력사는 복사할 수 없다.,False,False,False
+test,B10,P3,SAO,보안 담당자는 공용 모니터에 기밀 자료를 표시하지 않는다.,True,True,True
+test,B10,P3,ASO,공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.,True,True,False
+test,B10,P3,SOA,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.,False,True,False
+test,B10,P3,OSA,기밀 자료를 보안 담당자는 공용 모니터에 표시하지 않는다.,False,True,False
+test,B10,P3,OAS,기밀 자료를 공용 모니터에 보안 담당자는 표시하지 않는다.,False,False,False
+test,B10,P3,AOS,공용 모니터에 기밀 자료를 보안 담당자는 표시하지 않는다.,False,False,False
+test,B11,P3,SAO,관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다.,True,True,True
+test,B11,P3,ASO,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.,True,True,False
+test,B11,P3,SOA,관리자는 직원 노트북을 매월 첫째 주에 무작위로 점검한다.,False,True,False
+test,B11,P3,OSA,직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다.,False,True,False
+test,B11,P3,OAS,직원 노트북을 매월 첫째 주에 관리자는 무작위로 점검한다.,False,False,False
+test,B11,P3,AOS,매월 첫째 주에 직원 노트북을 관리자는 무작위로 점검한다.,False,False,False
+test,B12,P3,SAO,장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다.,True,True,True
+test,B12,P3,ASO,장애가 발생하면 즉시 운영팀은 예비 서버를 가동한다.,True,True,False
+test,B12,P3,SOA,장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다.,False,True,False
+test,B12,P3,OSA,장애가 발생하면 예비 서버를 운영팀은 즉시 가동한다.,False,True,False
+test,B12,P3,OAS,장애가 발생하면 예비 서버를 즉시 운영팀은 가동한다.,False,False,False
+test,B12,P3,AOS,장애가 발생하면 즉시 예비 서버를 운영팀은 가동한다.,False,False,False
+test,B13,P2,OS,그러나 관리자 권한을 임시 계정은 가질 수 없다.,False,True,False
+test,B13,P2,SO,그러나 임시 계정은 관리자 권한을 가질 수 없다.,False,True,True
+test,B14,P0,S,접속 기록은 1년간 보관된다.,False,False,True
+test,B15,P2,OS,"원칙적으로, 보안 교육을 모든 직원은 이수해야 한다.",False,True,False
+test,B15,P2,SO,"원칙적으로, 모든 직원은 보안 교육을 이수해야 한다.",False,True,True
+test,B16,P0,S,주말에는 외부 원격 접속이 차단된다.,False,False,True
+test,H01,P2,AO,외부 메신저로 이 문서는 공유하지 않는다.,True,True,False
+test,H01,P2,OA,이 문서는 외부 메신저로 공유하지 않는다.,True,True,True
+test,H02,P3,SAO,보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다.,True,True,True
+test,H02,P3,ASO,지난주에 보안팀이 어제 퇴사한 직원의 노트북을 회수했다.,True,True,False
+test,H02,P3,SOA,보안팀이 어제 퇴사한 직원의 노트북을 지난주에 회수했다.,False,True,False
+test,H02,P3,OSA,어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다.,False,True,False
+test,H02,P3,OAS,어제 퇴사한 직원의 노트북을 지난주에 보안팀이 회수했다.,False,False,False
+test,H02,P3,AOS,지난주에 어제 퇴사한 직원의 노트북을 보안팀이 회수했다.,False,False,False
+test,H03,P3,SAO,협력사 직원도 출입 시에 방문증을 패용해야 한다.,True,True,True
+test,H03,P3,ASO,출입 시에 협력사 직원도 방문증을 패용해야 한다.,True,True,False
+test,H03,P3,SOA,협력사 직원도 방문증을 출입 시에 패용해야 한다.,False,True,False
+test,H03,P3,OSA,방문증을 협력사 직원도 출입 시에 패용해야 한다.,False,True,False
+test,H03,P3,OAS,방문증을 출입 시에 협력사 직원도 패용해야 한다.,False,False,False
+test,H03,P3,AOS,출입 시에 방문증을 협력사 직원도 패용해야 한다.,False,False,False
+test,H04,P3,SAO,담당자가 고객에게 처리 결과를 통지한다.,True,True,True
+test,H04,P3,ASO,고객에게 담당자가 처리 결과를 통지한다.,True,True,False
+test,H04,P3,SOA,담당자가 처리 결과를 고객에게 통지한다.,False,True,False
+test,H04,P3,OSA,처리 결과를 담당자가 고객에게 통지한다.,False,True,False
+test,H04,P3,OAS,처리 결과를 고객에게 담당자가 통지한다.,False,False,False
+test,H04,P3,AOS,고객에게 처리 결과를 담당자가 통지한다.,False,False,False
+test,H05,P3,SAO,회사는 원격 근무자에 한해 VPN 계정을 발급한다.,True,True,False
+test,H05,P3,ASO,원격 근무자에 한해 회사는 VPN 계정을 발급한다.,True,True,True
+test,H05,P3,SOA,회사는 VPN 계정을 원격 근무자에 한해 발급한다.,False,True,False
+test,H05,P3,OSA,VPN 계정을 회사는 원격 근무자에 한해 발급한다.,False,True,False
+test,H05,P3,OAS,VPN 계정을 원격 근무자에 한해 회사는 발급한다.,False,False,False
+test,H05,P3,AOS,원격 근무자에 한해 VPN 계정을 회사는 발급한다.,False,False,False
+test,H06,P3,SAO,관리자만 서버실에 개인 휴대폰을 반입할 수 있다.,True,True,True
+test,H06,P3,ASO,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.,True,True,False
+test,H06,P3,SOA,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.,False,True,False
+test,H06,P3,OSA,개인 휴대폰을 관리자만 서버실에 반입할 수 있다.,False,True,False
+test,H06,P3,OAS,개인 휴대폰을 서버실에 관리자만 반입할 수 있다.,False,False,False
+test,H06,P3,AOS,서버실에 개인 휴대폰을 관리자만 반입할 수 있다.,False,False,False

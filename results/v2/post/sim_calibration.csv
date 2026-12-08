@@ -1,0 +1,11 @@
+﻿parser,condition,trials,model_correct,model_wrong,model_withheld,real_trials,real_correct,real_wrong,real_withheld
+gold,C,100,87,0,1,100,87,0,1
+gold,D3-2,300,223,7,3,300,223,7,3
+gold,D3-4,300,176,12,0,300,176,12,0
+gold,D3-6,300,150,7,2,300,150,7,2
+gold,D3-8,300,125,16,5,300,125,16,5
+rule,C,100,27,5,0,100,27,4,0
+rule,D3-2,300,82,17,4,300,87,18,2
+rule,D3-4,300,91,18,3,300,92,16,4
+rule,D3-6,300,78,14,8,300,86,15,7
+rule,D3-8,300,68,25,14,300,72,28,12

@@ -1,0 +1,126 @@
+{
+ "C1_K4_LLM_r100": {
+  "per_recipient": [
+   {
+    "recipient": "USER-A",
+    "kept": 0.36363636363636365,
+    "so_sentences": 19,
+    "fronted": 1,
+    "changed": 14,
+    "noticeable_changed": 4
+   },
+   {
+    "recipient": "USER-B",
+    "kept": 0.3181818181818182,
+    "so_sentences": 19,
+    "fronted": 5,
+    "changed": 15,
+    "noticeable_changed": 8
+   },
+   {
+    "recipient": "USER-C",
+    "kept": 0.5,
+    "so_sentences": 19,
+    "fronted": 3,
+    "changed": 11,
+    "noticeable_changed": 6
+   }
+  ],
+  "kept_rate_mean": 0.393939393939394,
+  "fronted_rate_mean": 0.15789473684210525,
+  "noticeable_mean": 6.0
+ },
+ "C2_K4_noLLM_r100": {
+  "per_recipient": [
+   {
+    "recipient": "USER-A",
+    "kept": 0.2727272727272727,
+    "so_sentences": 19,
+    "fronted": 3,
+    "changed": 16,
+    "noticeable_changed": 6
+   },
+   {
+    "recipient": "USER-B",
+    "kept": 0.2727272727272727,
+    "so_sentences": 19,
+    "fronted": 6,
+    "changed": 16,
+    "noticeable_changed": 9
+   },
+   {
+    "recipient": "USER-C",
+    "kept": 0.5,
+    "so_sentences": 19,
+    "fronted": 3,
+    "changed": 11,
+    "noticeable_changed": 6
+   }
+  ],
+  "kept_rate_mean": 0.34848484848484845,
+  "fronted_rate_mean": 0.21052631578947367,
+  "noticeable_mean": 7.0
+ },
+ "C3_K2_LLM_r100": {
+  "per_recipient": [
+   {
+    "recipient": "USER-A",
+    "kept": 0.6363636363636364,
+    "so_sentences": 19,
+    "fronted": 0,
+    "changed": 8,
+    "noticeable_changed": 4
+   },
+   {
+    "recipient": "USER-B",
+    "kept": 0.5454545454545454,
+    "so_sentences": 19,
+    "fronted": 0,
+    "changed": 10,
+    "noticeable_changed": 3
+   },
+   {
+    "recipient": "USER-C",
+    "kept": 0.5909090909090909,
+    "so_sentences": 19,
+    "fronted": 0,
+    "changed": 9,
+    "noticeable_changed": 3
+   }
+  ],
+  "kept_rate_mean": 0.5909090909090909,
+  "fronted_rate_mean": 0.0,
+  "noticeable_mean": 3.3333333333333335
+ },
+ "C4_K4_LLM_r60": {
+  "per_recipient": [
+   {
+    "recipient": "USER-A",
+    "kept": 0.7727272727272727,
+    "so_sentences": 19,
+    "fronted": 0,
+    "changed": 5,
+    "noticeable_changed": 2
+   },
+   {
+    "recipient": "USER-B",
+    "kept": 0.6818181818181818,
+    "so_sentences": 19,
+    "fronted": 2,
+    "changed": 7,
+    "noticeable_changed": 6
+   },
+   {
+    "recipient": "USER-C",
+    "kept": 0.7272727272727273,
+    "so_sentences": 19,
+    "fronted": 2,
+    "changed": 6,
+    "noticeable_changed": 3
+   }
+  ],
+  "kept_rate_mean": 0.7272727272727272,
+  "fronted_rate_mean": 0.07017543859649122,
+  "noticeable_mean": 3.6666666666666665
+ }
+}

@@ -1,0 +1,331 @@
+﻿config,recipient,sentence_id,pattern,carrier,slots,symbol,target_order,chosen_order,approved,embed_error,bits,original_kept
+C1_K4_LLM_r100,USER-A,B01,P3,True,4 5,3,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-A,B02,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,B03,P3,True,2 3,1,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,B04,P3,True,10 11,3,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,B05,P3,True,10 11,3,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-A,B06,P3,True,0 1,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-A,B07,P3,True,10 11,3,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,B08,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,B09,P3,True,7 8,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-A,B10,P3,True,4 5,3,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-A,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,B12,P3,True,9 10,3,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-A,B13,P2,True,5,1,OS,SO,False,True,1,True
+C1_K4_LLM_r100,USER-A,B14,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,USER-A,B15,P2,True,3,1,SO,SO,True,False,1,True
+C1_K4_LLM_r100,USER-A,B16,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,USER-A,H01,P2,True,10,1,OA,OA,True,False,1,True
+C1_K4_LLM_r100,USER-A,H02,P3,True,9 10,3,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-A,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-A,H05,P3,True,7 8,2,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-A,H06,P3,True,11 0,2,OSA,SAO,False,True,2,True
+C1_K4_LLM_r100,USER-B,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-B,B02,P3,True,6 7,2,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-B,B03,P3,True,2 3,1,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-B,B04,P3,True,10 11,0,OSA,SAO,False,True,2,True
+C1_K4_LLM_r100,USER-B,B05,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-B,B06,P3,True,0 1,1,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-B,B07,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-B,B08,P3,True,6 7,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-B,B09,P3,True,7 8,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-B,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-B,B11,P3,True,1 2,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-B,B12,P3,True,9 10,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-B,B13,P2,True,5,0,SO,SO,True,False,1,True
+C1_K4_LLM_r100,USER-B,B14,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,USER-B,B15,P2,True,3,1,SO,SO,True,False,1,True
+C1_K4_LLM_r100,USER-B,B16,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,USER-B,H01,P2,True,10,0,AO,AO,True,False,1,False
+C1_K4_LLM_r100,USER-B,H02,P3,True,9 10,2,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-B,H03,P3,True,1 2,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-B,H04,P3,True,1 2,2,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-B,H05,P3,True,7 8,0,ASO,ASO,True,False,2,True
+C1_K4_LLM_r100,USER-B,H06,P3,True,11 0,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-C,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-C,B02,P3,True,6 7,1,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-C,B03,P3,True,2 3,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B04,P3,True,10 11,1,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B05,P3,True,10 11,1,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,USER-C,B06,P3,True,0 1,2,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B07,P3,True,10 11,1,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B08,P3,True,6 7,1,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B09,P3,True,7 8,3,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,USER-C,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-C,B12,P3,True,9 10,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-C,B13,P2,True,5,0,SO,SO,True,False,1,True
+C1_K4_LLM_r100,USER-C,B14,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,USER-C,B15,P2,True,3,0,OS,OS,True,False,1,False
+C1_K4_LLM_r100,USER-C,B16,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,USER-C,H01,P2,True,10,0,AO,AO,True,False,1,False
+C1_K4_LLM_r100,USER-C,H02,P3,True,9 10,2,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-C,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,USER-C,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,USER-C,H05,P3,True,7 8,3,SAO,SAO,True,False,2,False
+C1_K4_LLM_r100,USER-C,H06,P3,True,11 0,3,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-1,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B02,P3,True,6 7,1,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B03,P3,True,2 3,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-1,B04,P3,True,10 11,0,OSA,SAO,False,True,2,True
+C1_K4_LLM_r100,SIMPLE-1,B05,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B06,P3,True,0 1,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B07,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B08,P3,True,6 7,1,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-1,B09,P3,True,7 8,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-1,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B12,P3,True,9 10,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,B13,P2,True,5,0,SO,SO,True,False,1,True
+C1_K4_LLM_r100,SIMPLE-1,B14,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,SIMPLE-1,B15,P2,True,3,0,OS,OS,True,False,1,False
+C1_K4_LLM_r100,SIMPLE-1,B16,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,SIMPLE-1,H01,P2,True,10,0,AO,AO,True,False,1,False
+C1_K4_LLM_r100,SIMPLE-1,H02,P3,True,9 10,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-1,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,H05,P3,True,7 8,2,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-1,H06,P3,True,11 0,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B02,P3,True,6 7,2,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B03,P3,True,2 3,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-2,B04,P3,True,10 11,0,OSA,SAO,False,True,2,True
+C1_K4_LLM_r100,SIMPLE-2,B05,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B06,P3,True,0 1,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B07,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B08,P3,True,6 7,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B09,P3,True,7 8,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-2,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B12,P3,True,9 10,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,B13,P2,True,5,0,SO,SO,True,False,1,True
+C1_K4_LLM_r100,SIMPLE-2,B14,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,SIMPLE-2,B15,P2,True,3,0,OS,OS,True,False,1,False
+C1_K4_LLM_r100,SIMPLE-2,B16,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,SIMPLE-2,H01,P2,True,10,0,AO,AO,True,False,1,False
+C1_K4_LLM_r100,SIMPLE-2,H02,P3,True,9 10,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-2,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-2,H05,P3,True,7 8,0,ASO,ASO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-2,H06,P3,True,11 0,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B02,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B03,P3,True,2 3,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-3,B04,P3,True,10 11,0,OSA,SAO,False,True,2,True
+C1_K4_LLM_r100,SIMPLE-3,B05,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B06,P3,True,0 1,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B07,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B08,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B09,P3,True,7 8,2,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-3,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B12,P3,True,9 10,0,OSA,OSA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,B13,P2,True,5,0,SO,SO,True,False,1,True
+C1_K4_LLM_r100,SIMPLE-3,B14,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,SIMPLE-3,B15,P2,True,3,0,OS,OS,True,False,1,False
+C1_K4_LLM_r100,SIMPLE-3,B16,P0,False,,,,S,,False,0,True
+C1_K4_LLM_r100,SIMPLE-3,H01,P2,True,10,0,AO,AO,True,False,1,False
+C1_K4_LLM_r100,SIMPLE-3,H02,P3,True,9 10,0,SAO,SAO,True,False,2,True
+C1_K4_LLM_r100,SIMPLE-3,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,H05,P3,True,7 8,2,SOA,SOA,True,False,2,False
+C1_K4_LLM_r100,SIMPLE-3,H06,P3,True,11 0,0,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B01,P3,True,4 5,3,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B02,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B03,P3,True,2 3,1,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B04,P3,True,10 11,3,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B05,P3,True,10 11,3,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-A,B06,P3,True,0 1,0,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B07,P3,True,10 11,3,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B08,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B09,P3,True,7 8,2,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B10,P3,True,4 5,3,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,B12,P3,True,9 10,3,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-A,B13,P2,True,5,1,OS,OS,False,False,1,False
+C2_K4_noLLM_r100,USER-A,B14,P0,False,,,,S,,False,0,True
+C2_K4_noLLM_r100,USER-A,B15,P2,True,3,1,SO,SO,True,False,1,True
+C2_K4_noLLM_r100,USER-A,B16,P0,False,,,,S,,False,0,True
+C2_K4_noLLM_r100,USER-A,H01,P2,True,10,1,OA,OA,True,False,1,True
+C2_K4_noLLM_r100,USER-A,H02,P3,True,9 10,3,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-A,H05,P3,True,7 8,2,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-A,H06,P3,True,11 0,2,OSA,OSA,False,False,2,False
+C2_K4_noLLM_r100,USER-B,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B02,P3,True,6 7,2,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B03,P3,True,2 3,1,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B04,P3,True,10 11,0,OSA,OSA,False,False,2,False
+C2_K4_noLLM_r100,USER-B,B05,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B06,P3,True,0 1,1,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B07,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B08,P3,True,6 7,2,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B09,P3,True,7 8,0,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-B,B11,P3,True,1 2,2,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B12,P3,True,9 10,2,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-B,B13,P2,True,5,0,SO,SO,True,False,1,True
+C2_K4_noLLM_r100,USER-B,B14,P0,False,,,,S,,False,0,True
+C2_K4_noLLM_r100,USER-B,B15,P2,True,3,1,SO,SO,True,False,1,True
+C2_K4_noLLM_r100,USER-B,B16,P0,False,,,,S,,False,0,True
+C2_K4_noLLM_r100,USER-B,H01,P2,True,10,0,AO,AO,True,False,1,False
+C2_K4_noLLM_r100,USER-B,H02,P3,True,9 10,2,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,H03,P3,True,1 2,2,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-B,H04,P3,True,1 2,2,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-B,H05,P3,True,7 8,0,ASO,ASO,True,False,2,True
+C2_K4_noLLM_r100,USER-B,H06,P3,True,11 0,0,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-C,B01,P3,True,4 5,0,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-C,B02,P3,True,6 7,1,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-C,B03,P3,True,2 3,0,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B04,P3,True,10 11,1,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B05,P3,True,10 11,1,OSA,OSA,True,False,2,False
+C2_K4_noLLM_r100,USER-C,B06,P3,True,0 1,2,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B07,P3,True,10 11,1,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B08,P3,True,6 7,1,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B09,P3,True,7 8,3,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C2_K4_noLLM_r100,USER-C,B11,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-C,B12,P3,True,9 10,2,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-C,B13,P2,True,5,0,SO,SO,True,False,1,True
+C2_K4_noLLM_r100,USER-C,B14,P0,False,,,,S,,False,0,True
+C2_K4_noLLM_r100,USER-C,B15,P2,True,3,0,OS,OS,True,False,1,False
+C2_K4_noLLM_r100,USER-C,B16,P0,False,,,,S,,False,0,True
+C2_K4_noLLM_r100,USER-C,H01,P2,True,10,0,AO,AO,True,False,1,False
+C2_K4_noLLM_r100,USER-C,H02,P3,True,9 10,2,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-C,H03,P3,True,1 2,0,SOA,SOA,True,False,2,False
+C2_K4_noLLM_r100,USER-C,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C2_K4_noLLM_r100,USER-C,H05,P3,True,7 8,3,SAO,SAO,True,False,2,False
+C2_K4_noLLM_r100,USER-C,H06,P3,True,11 0,3,SAO,SAO,True,False,2,True
+C3_K2_LLM_r100,USER-A,B01,P3,True,4,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B02,P3,True,6,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,B03,P3,True,2,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B04,P3,True,10,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,B05,P3,True,10,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B06,P3,True,0,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B07,P3,True,10,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,B08,P3,True,6,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,B09,P3,True,7,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B10,P3,True,4,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B11,P3,True,1,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,B12,P3,True,9,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,B13,P2,False,,,,SO,,False,0,True
+C3_K2_LLM_r100,USER-A,B14,P0,False,,,,S,,False,0,True
+C3_K2_LLM_r100,USER-A,B15,P2,False,,,,SO,,False,0,True
+C3_K2_LLM_r100,USER-A,B16,P0,False,,,,S,,False,0,True
+C3_K2_LLM_r100,USER-A,H01,P2,True,10,1,OA,OA,True,False,1,True
+C3_K2_LLM_r100,USER-A,H02,P3,True,9,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,H03,P3,True,1,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-A,H04,P3,True,1,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-A,H05,P3,True,7,1,SAO,SAO,True,False,1,False
+C3_K2_LLM_r100,USER-A,H06,P3,True,11,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B01,P3,True,4,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,B02,P3,True,6,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,B03,P3,True,2,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B04,P3,True,10,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B05,P3,True,10,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,B06,P3,True,0,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B07,P3,True,10,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B08,P3,True,6,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,B09,P3,True,7,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,B10,P3,True,4,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,B11,P3,True,1,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B12,P3,True,9,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,B13,P2,False,,,,SO,,False,0,True
+C3_K2_LLM_r100,USER-B,B14,P0,False,,,,S,,False,0,True
+C3_K2_LLM_r100,USER-B,B15,P2,False,,,,SO,,False,0,True
+C3_K2_LLM_r100,USER-B,B16,P0,False,,,,S,,False,0,True
+C3_K2_LLM_r100,USER-B,H01,P2,True,10,0,AO,AO,True,False,1,False
+C3_K2_LLM_r100,USER-B,H02,P3,True,9,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,H03,P3,True,1,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-B,H04,P3,True,1,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-B,H05,P3,True,7,0,ASO,ASO,True,False,1,True
+C3_K2_LLM_r100,USER-B,H06,P3,True,11,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,B01,P3,True,4,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,B02,P3,True,6,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B03,P3,True,2,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B04,P3,True,10,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B05,P3,True,10,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,B06,P3,True,0,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,B07,P3,True,10,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B08,P3,True,6,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B09,P3,True,7,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B10,P3,True,4,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,B11,P3,True,1,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,B12,P3,True,9,1,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,B13,P2,False,,,,SO,,False,0,True
+C3_K2_LLM_r100,USER-C,B14,P0,False,,,,S,,False,0,True
+C3_K2_LLM_r100,USER-C,B15,P2,False,,,,SO,,False,0,True
+C3_K2_LLM_r100,USER-C,B16,P0,False,,,,S,,False,0,True
+C3_K2_LLM_r100,USER-C,H01,P2,True,10,0,AO,AO,True,False,1,False
+C3_K2_LLM_r100,USER-C,H02,P3,True,9,1,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,H03,P3,True,1,0,SAO,SAO,True,False,1,True
+C3_K2_LLM_r100,USER-C,H04,P3,True,1,0,ASO,ASO,True,False,1,False
+C3_K2_LLM_r100,USER-C,H05,P3,True,7,1,SAO,SAO,True,False,1,False
+C3_K2_LLM_r100,USER-C,H06,P3,True,11,1,SAO,SAO,True,False,1,True
+C4_K4_LLM_r60,USER-A,B01,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,B02,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C4_K4_LLM_r60,USER-A,B03,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,B04,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,B05,P3,True,10 11,3,SAO,SAO,True,False,2,True
+C4_K4_LLM_r60,USER-A,B06,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,B07,P3,True,10 11,3,SOA,SOA,True,False,2,False
+C4_K4_LLM_r60,USER-A,B08,P3,True,6 7,3,SOA,SOA,True,False,2,False
+C4_K4_LLM_r60,USER-A,B09,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,B10,P3,True,4 5,3,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-A,B11,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,B12,P3,True,9 10,3,SAO,SAO,True,False,2,True
+C4_K4_LLM_r60,USER-A,B13,P2,True,5,1,OS,SO,False,True,1,True
+C4_K4_LLM_r60,USER-A,B14,P0,False,,,,S,,False,0,True
+C4_K4_LLM_r60,USER-A,B15,P2,True,3,1,SO,SO,True,False,1,True
+C4_K4_LLM_r60,USER-A,B16,P0,False,,,,S,,False,0,True
+C4_K4_LLM_r60,USER-A,H01,P2,True,10,1,OA,OA,True,False,1,True
+C4_K4_LLM_r60,USER-A,H02,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,H03,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-A,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-A,H05,P3,False,,,,ASO,,False,0,True
+C4_K4_LLM_r60,USER-A,H06,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B01,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B02,P3,True,6 7,2,OSA,OSA,True,False,2,False
+C4_K4_LLM_r60,USER-B,B03,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B04,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B05,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-B,B06,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B07,P3,True,10 11,0,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-B,B08,P3,True,6 7,2,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-B,B09,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C4_K4_LLM_r60,USER-B,B11,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,B12,P3,True,9 10,2,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-B,B13,P2,True,5,0,SO,SO,True,False,1,True
+C4_K4_LLM_r60,USER-B,B14,P0,False,,,,S,,False,0,True
+C4_K4_LLM_r60,USER-B,B15,P2,True,3,1,SO,SO,True,False,1,True
+C4_K4_LLM_r60,USER-B,B16,P0,False,,,,S,,False,0,True
+C4_K4_LLM_r60,USER-B,H01,P2,True,10,0,AO,AO,True,False,1,False
+C4_K4_LLM_r60,USER-B,H02,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,H03,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-B,H04,P3,True,1 2,2,OSA,OSA,True,False,2,False
+C4_K4_LLM_r60,USER-B,H05,P3,False,,,,ASO,,False,0,True
+C4_K4_LLM_r60,USER-B,H06,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B01,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B02,P3,True,6 7,1,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-C,B03,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B04,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B05,P3,True,10 11,1,OSA,OSA,True,False,2,False
+C4_K4_LLM_r60,USER-C,B06,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B07,P3,True,10 11,1,SAO,SAO,True,False,2,True
+C4_K4_LLM_r60,USER-C,B08,P3,True,6 7,1,SAO,SAO,True,False,2,True
+C4_K4_LLM_r60,USER-C,B09,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B10,P3,True,4 5,0,SAO,SAO,True,False,2,True
+C4_K4_LLM_r60,USER-C,B11,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,B12,P3,True,9 10,2,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-C,B13,P2,True,5,0,SO,SO,True,False,1,True
+C4_K4_LLM_r60,USER-C,B14,P0,False,,,,S,,False,0,True
+C4_K4_LLM_r60,USER-C,B15,P2,True,3,0,OS,OS,True,False,1,False
+C4_K4_LLM_r60,USER-C,B16,P0,False,,,,S,,False,0,True
+C4_K4_LLM_r60,USER-C,H01,P2,True,10,0,AO,AO,True,False,1,False
+C4_K4_LLM_r60,USER-C,H02,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,H03,P3,False,,,,SAO,,False,0,True
+C4_K4_LLM_r60,USER-C,H04,P3,True,1 2,0,ASO,ASO,True,False,2,False
+C4_K4_LLM_r60,USER-C,H05,P3,False,,,,ASO,,False,0,True
+C4_K4_LLM_r60,USER-C,H06,P3,False,,,,SAO,,False,0,True

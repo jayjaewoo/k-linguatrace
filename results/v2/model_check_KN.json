@@ -1,0 +1,221 @@
+{
+ "model": "KN",
+ "model_dir": "kanana-1.5-8b-instruct-int4-ov",
+ "questions": [
+  {
+   "q": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유를 두 문장으로 설명해 주세요.",
+   "answer": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유는 해킹이나 내부자에 의한 정보 유출 등 보안 사고를 예방하기 위해서입니다. 또한, 오래된 비밀번호가 유출되었을 경우 피해를 최소화하고, 최신 보안 위협에 대응할 수 있도록 주기적인 변경을 권장합니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 4.799
+  },
+  {
+   "q": "의심스러운 메일을 받았을 때 직원이 해야 할 일을 세 가지만 짧게 적어 주세요.",
+   "answer": "1. 메일 내용을 꼼꼼히 확인하고, 개인정보나 요청사항이 정상적인지 판단  \n2. 회사 공식 채널이 아닌 경로에서 온 경우 즉시 담당자에게 알림  \n3. 의심스러운 링크나 첨부파일은 실행하지 않고, 보안 담당자와 상의",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 3.678
+  },
+  {
+   "q": "'접근 권한 검토'가 무엇인지 처음 입사한 사람에게 한 문단으로 설명해 주세요.",
+   "answer": "'접근 권한 검토'란 조직이나 시스템 내에서 어떤 사람이 시스템, 데이터, 시스템 자원 등에 접근할 수 있는 권한이 적절한지 확인하는 과정을 의미합니다. 쉽게 말해, 해당 인물이 업무를 수행하는 데 필요한 최소한의 권한만을 부여하고, 불필요하거나 위험할 수 있는 권한은 제한하는 절차입니다. 예를 들어, 직원이 업무를 처리하기 위해 시스템에 로그인하거나 중요한 파일을 열람·수정할 때, 정말 필요한 권한만 가지고 있는지 다시 한 번 점검하는 것이 바로 '접근 권한 검토'입니다. 이를 통해 개인정보 유출, 시스템 해킹 등 보안 사고를 예방하고, 업무상 필요한 최적의 권한만을 부여하여 효율적이고 안전한 업무 환경을 조성할 수 있습니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 9.61
+  }
+ ],
+ "judgment": [
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "같음\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "<나> \n\n두 문장은 의미상으로는 같지만, 더 자연스럽고 읽기 편한 문장은 \"정보보호팀은 매년 상반기에 모의 해킹 훈련을 실시한다.\"입니다.  \n- **나) 정보보호팀은 매\n---retry---\n{\"answer\":\"<나>\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "정답: 같음\n\n두 문장은 의미상으로는 같지만, 문법적으로 약간 다르게 표현되었습니다.  \n- 가): \"신규 입사자는 입사 첫 주에 보안 서약서를 제출한다.\"  \n- 나): \"입사 첫\n---retry---\n{\"answer\": \"같음\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "답변: <나|가|같음>\n\n설명: 두 문장은 의미가 같으며, 자연스러운 표현에서도 큰 차이가 없습니다.  \n- \"신규 입사자는 입사 첫 주에 보안 서약서를 제출한다.\"  \n- \"입사 첫\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 서버 관리자는 매일 아침 시스템 로그를 확인한다.  \n나) 시스템 로그를 매일 아침 서버 관리자는 확인한다.\n\n두 문장은 의미상으로는 같지만, 자연스러운 한국어 문장으로는 **가)**가 더 올바르고 자연스\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답: <나>\n\n**이유:**  \n두 문장 모두 의미는 같지만, \"서버 관리자는 매일 아침 시스템 로그를 확인한다\"가 더 자연스럽고 간결합니다.  \n- \"시스템 로그를 매일 아침 서버 관리자는 확인\n---retry---\n{\"answer\":\"<나>\"}"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 각 부서장은 월말마다 부서원의 접근 권한을 재검토한다.  \n나) 월말마다 부서원의 접근 권한을 각 부서장은 재검토한다.\n\n두 문장은 의미는 같지만, 문장의 어순과 강\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "<나>\n---retry---\n{\"answer\":\"<나>\"}"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "같음\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "같음\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "가) 보안 담당자는 외부 감사 전에 취약점 점검 결과를 정리한다.  \n나) 외부 감사 전에 취약점 점검 결과를 보안 담당자는 정리한다.\n\n두 문장은 의미는 같지만, 문장의 구조와 자연스러움\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "답변: 같음\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "같음\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "<나>\n---retry---\n{\"answer\":\"<나>\"}"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "정답: <가|나|같음>\n\n이유:  \n두 문장은 의미상으로는 같지만, 문법적으로 더 자연스러운 표현은 \"시스템은 30분마다 사용자 세션을 갱신한다\"가 더 매끄럽습니다.\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "같음",
+   "pick": "같음",
+   "retried": true,
+   "raw": "<가|나|같음>\n\n두 문장은 같은 의미이며, 문법적으로도 자연스럽습니다.  \n- \"30분마다 사용자 세션을 시스템은 갱신한다.\" (가)  \n- \"시스템은 30분마다 사용자 세션을\n---retry---\n{\"answer\":\"같음\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.  \n나) 비밀유지 조항을 계약 체결 전에 법무팀은 검토한다.\n\n두 문장은 의미상으로는 같지만, 자연스러운 한국어 문장으로는\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "<나>\n---retry---\n{\"answer\":\"<나>\"}"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "가) 운영팀은 야간에 보안 패치를 일괄 적용한다.  \n나) 야간에 보안 패치를 운영팀은 일괄 적용한다.  \n\n두 문장은 의미는 같지만, 문법적으로 더 자연스러운 문장은 **가)**입니다.\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "<나>\n---retry---\n{\"answer\":\"<나>\"}"
+  }
+ ],
+ "original_preferred": 10,
+ "n": 20,
+ "rate": 0.5,
+ "passed": false,
+ "picks": {
+  "orig": 10,
+  "alt": 0,
+  "같음": 10,
+  "null": 0
+ },
+ "position_bias_first": 4,
+ "seconds": 0.0
+}

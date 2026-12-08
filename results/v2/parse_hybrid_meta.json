@@ -1,0 +1,9 @@
+{
+ "sentences": 204,
+ "sources": {
+  "hybrid": 153,
+  "rule(JSON 실패)": 50,
+  "rule(개수 불일치 8≠7)": 1
+ },
+ "seconds": 0.0
+}

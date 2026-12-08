@@ -1,0 +1,15 @@
+{
+ "family": "K",
+ "model": "KN",
+ "model_dir": "kanana-1.5-8b-instruct-int4-ov",
+ "variants": 200,
+ "score_calls": 132,
+ "score_retry": 0,
+ "score_fail": 0,
+ "pair_calls": 400,
+ "pair_retry": 397,
+ "pair_fail": 39,
+ "variants_missing_scores": 0,
+ "variants_missing_pair": 6,
+ "seconds": 0.8
+}

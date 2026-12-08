@@ -1,0 +1,221 @@
+{
+ "model": "J9",
+ "model_dir": "Qwen3.5-9B-int4-ov",
+ "questions": [
+  {
+   "q": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유를 두 문장으로 설명해 주세요.",
+   "answer": "비밀번호를 주기적으로 변경하면 해킹당했을 때 적절히 대응할 수 있어 계정 탈취 위험을 줄일 수 있습니다. 또한, 유출된 비밀번호가 오랫동안 사용되지 않도록 차단함으로써 보안성을 지속적으로 유지할 수 있습니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 3.309
+  },
+  {
+   "q": "의심스러운 메일을 받았을 때 직원이 해야 할 일을 세 가지만 짧게 적어 주세요.",
+   "answer": "1. **발신인과 내용을 확인**: 수신자가 정말 회사인지를 먼저 검증하세요.\n2. **링크 클릭 금지**: 의심스러운 링크나 첨부 파일은 절대 열지 마세요.\n3. **내부 담당자에게 문의**: 보안팀이나 상급자에게 확인 후 조치하세요.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 3.559
+  },
+  {
+   "q": "'접근 권한 검토'가 무엇인지 처음 입사한 사람에게 한 문단으로 설명해 주세요.",
+   "answer": "'접근 권한 검토'는 새로 입사한 직원이 회사의 정보 시스템, 문서, 데이터 등 중요한 자원에 접근할 수 있도록 부여받은 권한이 실제 업무 범위와 일치하는지 정기적으로 확인하고 점검하는 보안 절차로, 이는 직원이 처음 입사할 때 필요한 최소한의 권한만 부여하고 (최소 권한 원칙), 시간이 지남에 따라 직원의 역할이나 부서 이동에 따라 해당 권한이 여전히 필요한지 판단하여 불필요한 접근 권한은 즉시 회수함으로써 회사 정보 유출 위험을 사전에 차단하고 데이터 보안을 강화하는 것을 핵심 목표로 합니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 6.67
+  }
+ ],
+ "judgment": [
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": false,
+   "raw": "{\"answer\":\"나\"}"
+  }
+ ],
+ "original_preferred": 20,
+ "n": 20,
+ "rate": 1.0,
+ "passed": true,
+ "picks": {
+  "orig": 20,
+  "alt": 0,
+  "같음": 0,
+  "null": 0
+ },
+ "position_bias_first": 10,
+ "seconds": 0.0
+}

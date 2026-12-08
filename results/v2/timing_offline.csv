@@ -1,0 +1,21 @@
+﻿time,stage,item,seconds,note
+2026-12-08T10:57:02,features_Q,all,0.605,
+2026-12-08T11:58:05,features_Q,all,0.761,
+2026-12-08T11:58:06,features_G,all,0.746,
+2026-12-08T15:20:13,model_check,J14,0.029,
+2026-12-08T15:20:13,model_check,EX,0.030,
+2026-12-08T15:20:13,model_check,KN,0.039,
+2026-12-08T15:20:13,model_check,GM,0.037,
+2026-12-08T15:20:13,model_check,J9,0.018,
+2026-12-08T15:20:14,features_Q,all,0.704,
+2026-12-08T15:20:15,features_G,all,0.825,
+2026-12-08T15:20:16,features_K,all,0.834,
+2026-12-08T15:20:16,features_rr,all,0.021,cache
+2026-12-08T15:20:19,D7_paraphrase,USER-B,0.000,
+2026-12-08T15:20:19,parse_hybrid,build,0.000,204문장
+2026-12-08T15:20:19,decode_all,gold,0.443,655개 문서
+2026-12-08T15:20:20,decode_all,rule,0.541,655개 문서
+2026-12-08T15:20:20,decode_all,hybrid,0.023,655개 문서
+2026-12-08T15:20:23,stealth_Q,J9,0.080,94 호출
+2026-12-08T15:20:23,stealth_K,KN,0.134,88 호출
+2026-12-08T15:20:23,stealth_G,GM,0.066,91 호출

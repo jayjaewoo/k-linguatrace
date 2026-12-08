@@ -1,0 +1,221 @@
+{
+ "model": "GM",
+ "model_dir": "gemma-2-9b-it-int4-ov",
+ "questions": [
+  {
+   "q": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유를 두 문장으로 설명해 주세요.",
+   "answer": "회사에서 비밀번호를 주기적으로 바꾸는 것은 보안을 강화하기 위한 것입니다. \n\n비밀번호가 유출될 경우 해커가 계속해서 사용할 수 있는 기회를 줄여 회사 시스템과 데이터를 보호하기 위해서입니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 4.168
+  },
+  {
+   "q": "의심스러운 메일을 받았을 때 직원이 해야 할 일을 세 가지만 짧게 적어 주세요.",
+   "answer": "의심스러운 이메일을 받았을 때 직원이 해야 할 일 세 가지:\n\n1. **클릭하지 마세요:**  링크나 첨부 파일을 클릭하지 마세요. 이메일의 출처를 확인하고, 공식적인 주소인지 확인하세요.\n2. **회사 IT 담당자에게 알리세요:** 의심스러운 이메일을 IT 담당자에게 전달하여 확인을 요청하세요.\n3. **이메일을 삭제하세요:**  위험을 줄이기 위해 이메일을 삭제하세요.",
+   "hangul_ratio": 0.971,
+   "broken": 0,
+   "seconds": 8.205
+  },
+  {
+   "q": "'접근 권한 검토'가 무엇인지 처음 입사한 사람에게 한 문단으로 설명해 주세요.",
+   "answer": "'접근 권한 검토'는 회사 내에서 특정 정보나 시스템에 누가 얼마나 접근할 수 있는지 결정하는 과정입니다. 마치 집의 열쇠를 주는 것처럼, 회사는 중요한 정보를 보호하기 위해 각 직원에게 필요한 정보만 접근할 수 있도록 권한을 부여합니다. 이는 회사의 비밀 정보를 유지하고, 개인 정보를 보호하며, 효율적인 업무를 위한 필수적인 절차입니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 7.282
+  }
+ ],
+ "judgment": [
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "정답은 **<가>** 입니다. \n\n문장 (가)가 더 자연스러운 이유는 다음과 같습니다.\n\n* **주어-동사 순서:** 한국어는 일반적으로 주어-동사 순서로 문장을 구성\n---retry---\n```json\n{\"answer\":\"<가\"} \n```"
+  },
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나** 입니다. \n\n두 문장은 같은 내용을 담고 있지만, 문장 나의 경우 주어와 동사의 순서가 자연스럽습니다. \n\n* **나) 정보보호팀은 매년 상반기에 모의\n---retry---\n```json\n{\"answer\": \"나\"}\n```"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **<가>** 입니다. \n\n문장 (가)가 더 자연스러운 이유는 다음과 같습니다.\n\n* **주어-동사-목적어**의 문장 구조를 따르기 때문에 자연스럽게\n---retry---\n{\"answer\":\"<가>\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 신규 입사자는 입사 첫 주에 보안 서약서를 제출한다.** 입니다. \n\n**이유:**\n\n* 문장 나)는 주어(신규 입사자)와 동사(제출한다)의\n---retry---\n```json\n{\"answer\": \"나\"}\n```"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "답변: 가 \n\n문장 (가) \"서버 관리자는 매일 아침 시스템 로그를 확인한다.\" 가 더 자연스럽습니다. \n\n이유는 다음과 같습니다:\n\n* **주어-동사-목적어 순서\n---retry---\n```json\n{\"answer\": \"가\"} \n```"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 서버 관리자는 매일 아침 시스템 로그를 확인한다.** 입니다. \n\n이유는 다음과 같습니다.\n\n* **자연스러움:** 문장 나)는 주어(서버 관리자)와 동작(\n---retry---\n```json\n{\"answer\": \"나\"}\n```"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **<가>** 입니다. \n\n문장 (가)가 더 자연스러운 이유는 다음과 같습니다.\n\n* **주어-동사 순서:** 한국어는 일반적으로 주어-동사 순서를 따릅니다.\n---retry---\n```json\n{\"answer\":\"<가>\"}\n```"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 각 부서장은 월말마다 부서원의 접근 권한을 재검토한다.** 입니다. \n\n**이유:**\n\n* 문장 나)는 주어(각 부서장)와 동사(재검토한다\n---retry---\n```json\n{\"answer\":\"나\"}\n```"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "답변: 가 \n\n**해설:**\n\n문장 (가) \"방화벽은 자동으로 의심스러운 접속을 차단한다.\" 는 문장 구조가 더 자연스럽습니다. \n\n* 주어(방화벽)와 동\n---retry---\n```json\n{\"answer\":\"가\"}\n```"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 방화벽은 자동으로 의심스러운 접속을 차단한다.** 입니다. \n\n**이유:**\n\n* 문장 나)는 주어(방화벽)와 동사(차단한다)의 관계가 더 자연\n---retry---\n```json\n{\"answer\":\"나\"}\n```"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **<가>** 입니다. \n\n문장 (가)가 더 자연스러운 이유는 다음과 같습니다.\n\n* **주어-동사-목적어**의 문장 구조를 따르기 때문에 문맥이 더 명\n---retry---\n```json\n{\"answer\": \"가\"}\n```"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 보안 담당자는 외부 감사 전에 취약점 점검 결과를 정리한다.** 입니다. \n\n**이유:**\n\n* 문장 (가)는 \"외부 감사 전에\"라는 부분이 조금 어색\n---retry---\n```json\n{\"answer\": \"나\"}\n```"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **가)** 입니다. \n\n문장 (가)는 문장 구조가 더 자연스럽고 읽기 쉽습니다. \n\n* **문장 (가)**는 주어(직원들), 동사(사용할 수 있다), 목\n---retry---\n```json\n{\"answer\": \"가\"} \n```"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 직원들은 회의실에서 화면 공유 기능을 사용할 수 있다.** 입니다. \n\n**이유:**\n\n* 문장 나)는 주어(직원들)와 동작(화면 공유 기능 사용)이 더 자연\n---retry---\n```json\n{\"answer\": \"나\"}\n```"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **가)** 입니다. \n\n\"시스템은 30분마다 사용자 세션을 갱신한다\"는 문장이 자연스럽습니다. \n\n이유는 다음과 같습니다:\n\n* **주어-동사-목\n---retry---\n```json\n{\"answer\": \"가\"}\n```"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 시스템은 30분마다 사용자 세션을 갱신한다.** 입니다. \n\n이유는 다음과 같습니다.\n\n* **자연스러움:** 문장 나)는 주어(시스템)와 동작\n---retry---\n```json\n{\"answer\": \"나\"} \n```"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "답변: 가 \n\n**해설:**\n\n문장 (가) \"법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.\" 는 문장 구조가 더 자연스럽습니다. \n\n* 주어(법무팀\n---retry---\n{\"answer\":\"가\"}"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.** 입니다. \n\n**이유:**\n\n* 문장 **나)**는 문맥이 더 자연스럽고 직관적입니다. \"비밀\n---retry---\n```json\n{\"answer\":\"나\"}\n```"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "가",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **<가>** 입니다. \n\n\"운영팀은 야간에 보안 패치를 일괄 적용한다\" 문장이 더 자연스럽습니다. \n\n이유는 다음과 같습니다:\n\n* **주어-동사-\n---retry---\n```json\n{\"answer\":\"<가>\"}\n```"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": "나",
+   "pick": "orig",
+   "retried": true,
+   "raw": "정답은 **나) 운영팀은 야간에 보안 패치를 일괄 적용한다.** 입니다. \n\n**이유:**\n\n* 문장 (나)는 주어(운영팀)와 동작(보안 패치 일괄 적용)\n---retry---\n```json\n{\"answer\":\"나\"}\n```"
+  }
+ ],
+ "original_preferred": 19,
+ "n": 20,
+ "rate": 0.95,
+ "passed": true,
+ "picks": {
+  "orig": 19,
+  "alt": 0,
+  "같음": 0,
+  "null": 1
+ },
+ "position_bias_first": 9,
+ "seconds": 0.0
+}

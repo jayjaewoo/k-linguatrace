@@ -1,0 +1,14 @@
+{
+ "families": [
+  "Q",
+  "K",
+  "G"
+ ],
+ "rerank": true,
+ "rows": 200,
+ "missing": {
+  "Q": 6,
+  "K": 33,
+  "G": 16
+ }
+}

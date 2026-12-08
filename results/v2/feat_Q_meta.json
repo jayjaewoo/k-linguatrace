@@ -1,0 +1,15 @@
+{
+ "family": "Q",
+ "model": "J14",
+ "model_dir": "Qwen3-14B-int4-ov",
+ "variants": 200,
+ "score_calls": 132,
+ "score_retry": 0,
+ "score_fail": 0,
+ "pair_calls": 400,
+ "pair_retry": 193,
+ "pair_fail": 6,
+ "variants_missing_scores": 0,
+ "variants_missing_pair": 0,
+ "seconds": 0.7
+}

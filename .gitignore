@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.err
+models/
+cache/
+*.safetensors
+*.bin

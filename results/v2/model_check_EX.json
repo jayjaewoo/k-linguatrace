@@ -1,0 +1,221 @@
+{
+ "model": "EX",
+ "model_dir": "EXAONE-4.0-1.2B-int4-ov",
+ "questions": [
+  {
+   "q": "회사에서 비밀번호를 주기적으로 바꾸라고 하는 이유를 두 문장으로 설명해 주세요.",
+   "answer": "비밀번호 변경 주기를 주기적으로 적용하는 것은 사용자의 계정 보안을 강화하고, 해킹이나 유출 사고 시 피해를 최소화하기 위함입니다. 또한, 장기적으로 계정 사용 패턴을 모니터링하고 의심스러운 접근을 조기에 감지할 수 있습니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 0.792
+  },
+  {
+   "q": "의심스러운 메일을 받았을 때 직원이 해야 할 일을 세 가지만 짧게 적어 주세요.",
+   "answer": "1. 즉시 확인하고 확인하지 않은 메일은 차단합니다.  \n2. 의심스러운 내용은 관련 부서나 보안팀에 보고합니다.  \n3. 중요한 정보는 확인 후 승인 절차를 거칩니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 0.565
+  },
+  {
+   "q": "'접근 권한 검토'가 무엇인지 처음 입사한 사람에게 한 문단으로 설명해 주세요.",
+   "answer": "접근 권한 검토는 시스템이나 자원에 대한 접근을 허용하거나 제한하는 권한을 평가하고 관리하는 과정으로, 보안 강화를 위해 필수적인 절차입니다. 처음 입사한다면, 특정 파일, 데이터베이스, 애플리케이션 등에 누구나 접근할 수 있는 기본 권한을 부여한 후, 주기적으로 권한을 점검하여 불필요한 접근을 차단하거나 필요한 사용자만 허용하는 방식으로 진행합니다. 이는 내부자 위협이나 사고 시 피해 확산을 방지하는 핵심적인 예방 조치입니다.",
+   "hangul_ratio": 1.0,
+   "broken": 0,
+   "seconds": 1.262
+  }
+ ],
+ "judgment": [
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "더 자연스러운 문장은 다음과 같습니다:  \n\n**나) 정보보호팀은 매년 상반기에 모의 해킹 훈련을 실시한다.**  \n\n이유:  \n- \"가\" 문장은 수동형(\"훈련을 실시한다\")으로 표현되어 주체(정보보호\n---retry---\n```json\n{\"answer\":\"<나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T01",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 모의 해킹 훈련을 매년 상반기에 정보보호팀이 실시한다.  \n\nJSON: {\"answer\":\"<가|나|같음>\"}\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": "나",
+   "pick": "alt",
+   "retried": false,
+   "raw": "더 자연스러운 문장은 다음과 같습니다:\n\n{\"answer\":\"나\"}"
+  },
+  {
+   "sentence_id": "T02",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 입사 첫 주에 보안 서약서를 신규 입사자는 제출한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 서버 관리자는 매일 아침 시스템 로그를 확인한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T03",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 시스템 로그를 매일 아침 서버 관리자는 확인한다.  \n나) 서버 관리자는 매일 아침 시스템 로그를 확인한다.  \n\n두 문장은 의미상 동일하며, 사내 보안 지침으로 자연스러운 표현은 다음과 같습니다:  \n\n**나) 서버\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 각 부서장은 월말마다 부서원의 접근 권한을 재검토한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T04",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 월말마다 부서원의 접근 권한을 각 부서장은 재검토한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 방화벽은 자동으로 의심스러운 접속을 차단한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T05",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 의심스러운 접속을 자동으로 방화벽은 차단한다.  \n나) 방화벽은 자동으로 의심스러운 접속을 차단한다.  \n\n두 문장은 의미상 동일하며, 사내 보안 지침으로 자연스러운 표현은 다음과 같습니다:  \n\n**나\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가)와 나)는 의미상 큰 차이가 없으며, 두 문장 모두 같은 내용을 담고 있습니다. 따라서 정답은 다음과 같습니다.\n\n```json\n{\"answer\":\"<가|나|같음>\"}\n```\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T06",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 외부 감사 전에 취약점 점검 결과를 보안 담당자가 정리한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 직원들은 회의실에서 화면 공유 기능을 사용할 수 있다.  \n나) 회의실에서 직원들은 화면 공유 기능을 사용할 수 있다.  \n\n두 문장은 의미상 큰 차이가 없지만, 사내 보안 지침이라는 맥락에서는 공식적\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T07",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 화면 공유 기능을 회의실에서 직원들은 사용할 수 있다.  \n나) 직원들은 회의실에서 화면 공유 기능을 사용할 수 있다.  \n\n두 문장은 의미상 동일하며, 사내 보안 지침으로서 더 자연스러운 표현은 **\"\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 시스템은 30분마다 사용자 세션을 갱신한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T08",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가)와 나)는 의미가 거의 동일하며, 사내 보안 지침의 문맥상 자연스러운 표현은 다음과 같습니다.  \n\n```json\n{\"answer\":\"<가|나|같음>\"}\n```\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.  \n나) 법무팀이 계약 체결 전에 비밀유지 조항을 검토한다.  \n\n두 문장은 의미상 동일한 내용을 담고 있지만, 자연스러운 표현을 위해 '계약 체결 전\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T09",
+   "alt_order": "OAS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 비밀유지 조항을 계약 체결 전에 법무팀은 검토한다.  \n나) 법무팀은 계약 체결 전에 비밀유지 조항을 검토한다.  \n\n두 문장은 의미상 동일하며, 사내 보안 지침으로서 자연스러운 표현은 다음과 같습니다:\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": true,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 운영팀은 야간에 보안 패치를 일괄 적용한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  },
+  {
+   "sentence_id": "T10",
+   "alt_order": "AOS",
+   "orig_first": false,
+   "answer": null,
+   "pick": null,
+   "retried": true,
+   "raw": "가) 야간에 보안 패치를 운영팀은 일괄 적용한다.\n---retry---\n```json\n{\"answer\":\"<가|나|같음>\"}\n```"
+  }
+ ],
+ "original_preferred": 0,
+ "n": 20,
+ "rate": 0.0,
+ "passed": false,
+ "picks": {
+  "orig": 0,
+  "alt": 1,
+  "같음": 0,
+  "null": 19
+ },
+ "position_bias_first": 0,
+ "seconds": 0.0
+}

@@ -1,0 +1,240 @@
+{
+ "started": "2026-12-08T15:19:12",
+ "offline": false,
+ "config_sha": "1b7dfa7d43a213c7",
+ "python": "3.12.10",
+ "openvino_genai": "2026.4.1.0-3408-ab01d1771e4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "models": {
+  "J14": "Qwen3-14B-int4-ov",
+  "J9": "Qwen3.5-9B-int4-ov",
+  "EX": "EXAONE-4.0-1.2B-int4-ov",
+  "GM": "gemma-2-9b-it-int4-ov",
+  "RR": "Qwen3-Reranker-0.6B-int8-ov",
+  "KN": "kanana-1.5-8b-instruct-int4-ov"
+ },
+ "labels_sha": "006fdd432ef3cdc1",
+ "steps": [
+  {
+   "step": "verify",
+   "argv": [
+    "orders"
+   ],
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "model_check",
+   "argv": [
+    "model_check",
+    "J14",
+    "EX",
+    "KN",
+    "GM",
+    "J9"
+   ],
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "labels",
+   "argv": [
+    "labels",
+    "finalize"
+   ],
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "features_rule",
+   "argv": [
+    "features",
+    "rule"
+   ],
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "features_Q",
+   "argv": [
+    "features",
+    "fam",
+    "Q"
+   ],
+   "exit": 0,
+   "seconds": 1.4
+  },
+  {
+   "step": "features_G",
+   "argv": [
+    "features",
+    "fam",
+    "G"
+   ],
+   "exit": 0,
+   "seconds": 1.7
+  },
+  {
+   "step": "features_K",
+   "argv": [
+    "features",
+    "fam",
+    "K"
+   ],
+   "exit": 0,
+   "seconds": 1.3
+  },
+  {
+   "step": "features_rr",
+   "argv": [
+    "features",
+    "rr"
+   ],
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "features_merge",
+   "argv": [
+    "features",
+    "merge"
+   ],
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "filter",
+   "argv": [
+    "filter_ml",
+    "all"
+   ],
+   "exit": 0,
+   "seconds": 1.4
+  },
+  {
+   "step": "embed",
+   "argv": [
+    "embed"
+   ],
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "attacks_build",
+   "argv": [
+    "attacks",
+    "build"
+   ],
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "d7_paraphrase",
+   "argv": [
+    "parse_hybrid",
+    "paraphrase"
+   ],
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "d7_index",
+   "argv": [
+    "attacks",
+    "add_d7"
+   ],
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "hybrid_build",
+   "argv": [
+    "parse_hybrid",
+    "build"
+   ],
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "attacks_decode",
+   "argv": [
+    "attacks",
+    "decode",
+    "gold",
+    "rule",
+    "hybrid"
+   ],
+   "exit": 0,
+   "seconds": 1.6
+  },
+  {
+   "step": "sim100",
+   "argv": [
+    "attacks",
+    "sim"
+   ],
+   "exit": 0,
+   "seconds": 3.2
+  },
+  {
+   "step": "parse_eval",
+   "argv": [
+    "parse_hybrid",
+    "eval"
+   ],
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "stealth_stats",
+   "argv": [
+    "stealth",
+    "stats"
+   ],
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "stealth_detect",
+   "argv": [
+    "stealth",
+    "detect",
+    "Q",
+    "K",
+    "G"
+   ],
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "stealth_summary",
+   "argv": [
+    "stealth",
+    "summary"
+   ],
+   "exit": 0,
+   "seconds": 0.9
+  },
+  {
+   "step": "report_numbers",
+   "argv": [
+    "report_numbers"
+   ],
+   "exit": 0,
+   "seconds": 0.3
+  }
+ ],
+ "finished": "2026-12-08T15:19:28",
+ "filter_hashes": {
+  "F5-all": "accefa21ad039f17c49281530e85292923dd595d2ce490e64a5bff1ab11a4f3f",
+  "F5-noQ": "b66fd127f5332400337cc85a03d79ff626a03e77260f8460218c63baa9484652",
+  "F5-noK": "66e8eed92e7fe34a3654504670592e220e4f3a356210c4d5e1bd0945c65d94da",
+  "F5-noG": "1a0ac51df71a5b9a4abd60221484050b219e10f8185be9354016ee8a433d9473",
+  "F5-LLM": "34e9f134c9fce9e6f1b1cc5a320d0e1777dc58e466c455676120037bf7dda92e",
+  "F5-rule": "d2511c7fbb7c2f5d03634ef9e4f4d57fb9e6ec933cd43df4259eda291f202dc7",
+  "F5-Qonly": "93081724f349c8e652dcf63de43b70cd31ee0397bec2b05ae8b294b883740abd",
+  "F5-Konly": "18d826aafd00f826f3d1199bdebfab80747ff334df496ecf5072b3da3de08e3d",
+  "F5-Gonly": "07701a0fa004fab05ea9d1d39ff006e7e337749ac37432498ef8acf46584eb40"
+ },
+ "report_numbers_sha": "e8a0abde51fdf8cb"
+}

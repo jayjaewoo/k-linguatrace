@@ -1,0 +1,177 @@
+﻿detector,model,unit,config,recipient,position,changed,suspicion,retried,text
+G,GM,sentence,MASTER,,0,False,2,False,관리자는 매주 금요일에 접근 권한 목록을 검토한다.
+G,GM,sentence,MASTER,,1,False,2,False,백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다.
+G,GM,sentence,MASTER,,2,False,2,False,보안팀은 매우 신속하게 침해 사고의 원인을 분석한다.
+G,GM,sentence,MASTER,,3,False,2,False,모든 사용자는 90일마다 비밀번호를 변경해야 한다.
+G,GM,sentence,MASTER,,4,False,1,False,시스템은 로그인 화면에서 다중 인증 코드를 요구한다.
+G,GM,sentence,MASTER,,5,False,2,False,인사팀은 퇴사 당일에 해당 직원의 계정을 비활성화한다.
+G,GM,sentence,MASTER,,6,False,2,False,감사 담당자는 분기별로 개인정보 처리 기록을 점검한다.
+G,GM,sentence,MASTER,,7,False,3,False,개발팀은 암호화된 채널로 소스 코드를 전송한다.
+G,GM,sentence,MASTER,,8,False,2,False,외부 협력사는 사전 승인 없이 내부 문서를 복사할 수 없다.
+G,GM,sentence,MASTER,,9,False,2,False,보안 담당자는 공용 모니터에 기밀 자료를 표시하지 않는다.
+G,GM,sentence,MASTER,,10,False,2,False,관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다.
+G,GM,sentence,MASTER,,11,False,3,False,장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다.
+G,GM,sentence,MASTER,,12,False,3,False,그러나 임시 계정은 관리자 권한을 가질 수 없다.
+G,GM,sentence,MASTER,,13,False,2,False,접속 기록은 1년간 보관된다.
+G,GM,sentence,MASTER,,14,False,1,False,"원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,sentence,MASTER,,15,False,2,False,주말에는 외부 원격 접속이 차단된다.
+G,GM,sentence,MASTER,,16,False,1,False,이 문서는 외부 메신저로 공유하지 않는다.
+G,GM,sentence,MASTER,,17,False,3,False,보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다.
+G,GM,sentence,MASTER,,18,False,3,False,협력사 직원도 출입 시에 방문증을 패용해야 한다.
+G,GM,sentence,MASTER,,19,False,2,False,담당자가 고객에게 처리 결과를 통지한다.
+G,GM,sentence,MASTER,,20,False,2,False,원격 근무자에 한해 회사는 VPN 계정을 발급한다.
+G,GM,sentence,MASTER,,21,False,3,False,관리자만 서버실에 개인 휴대폰을 반입할 수 있다.
+G,GM,sentence,C1-G,USER-A,0,True,2,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다.
+G,GM,sentence,C1-G,USER-A,2,True,2,False,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.
+G,GM,sentence,C1-G,USER-A,3,True,2,False,90일마다 모든 사용자는 비밀번호를 변경해야 한다.
+G,GM,sentence,C1-G,USER-A,4,True,1,False,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,sentence,C1-G,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.
+G,GM,sentence,C1-G,USER-A,6,True,3,False,감사 담당자는 개인정보 처리 기록을 분기별로 점검한다.
+G,GM,sentence,C1-G,USER-A,7,True,3,False,개발팀은 소스 코드를 암호화된 채널로 전송한다.
+G,GM,sentence,C1-G,USER-A,8,True,3,False,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.
+G,GM,sentence,C1-G,USER-A,9,True,3,False,공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.
+G,GM,sentence,C1-G,USER-A,17,True,3,False,지난주에 보안팀이 어제 퇴사한 직원의 노트북을 회수했다.
+G,GM,sentence,C1-G,USER-A,19,True,3,False,담당자가 처리 결과를 고객에게 통지한다.
+G,GM,sentence,C1-G,USER-A,20,True,3,False,VPN 계정을 회사는 원격 근무자에 한해 발급한다.
+G,GM,sentence,C1-G,USER-A,21,True,3,False,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.
+G,GM,sentence,C1-G,USER-B,0,True,2,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다.
+G,GM,sentence,C1-G,USER-B,4,True,2,False,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,sentence,C1-G,USER-B,6,True,2,False,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.
+G,GM,sentence,C1-G,USER-B,9,True,2,False,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,sentence,C1-G,USER-B,11,True,3,False,장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다.
+G,GM,sentence,C1-G,USER-B,16,True,2,False,외부 메신저로 이 문서는 공유하지 않는다.
+G,GM,sentence,C1-G,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.
+G,GM,sentence,C1-G,USER-C,10,True,2,False,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.
+G,GM,sentence,C1-G,USER-C,18,True,3,False,출입 시에 협력사 직원도 방문증을 패용해야 한다.
+G,GM,sentence,C1-G,USER-C,21,True,3,False,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.
+G,GM,sentence,C0,USER-A,0,True,2,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다.
+G,GM,sentence,C0,USER-A,1,True,2,False,전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다.
+G,GM,sentence,C0,USER-A,2,True,3,False,침해 사고의 원인을 보안팀은 매우 신속하게 분석한다.
+G,GM,sentence,C0,USER-A,3,True,2,False,90일마다 모든 사용자는 비밀번호를 변경해야 한다.
+G,GM,sentence,C0,USER-A,4,True,1,False,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,sentence,C0,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.
+G,GM,sentence,C0,USER-A,6,True,3,False,개인정보 처리 기록을 감사 담당자는 분기별로 점검한다.
+G,GM,sentence,C0,USER-A,7,True,3,False,암호화된 채널로 개발팀은 소스 코드를 전송한다.
+G,GM,sentence,C0,USER-A,8,True,3,False,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.
+G,GM,sentence,C0,USER-A,9,True,3,False,공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.
+G,GM,sentence,C0,USER-A,10,True,2,False,직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다.
+G,GM,sentence,C0,USER-A,12,True,4,False,그러나 관리자 권한을 임시 계정은 가질 수 없다.
+G,GM,sentence,C0,USER-A,17,True,3,False,어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다.
+G,GM,sentence,C0,USER-A,19,True,3,False,담당자가 처리 결과를 고객에게 통지한다.
+G,GM,sentence,C0,USER-A,20,True,3,False,VPN 계정을 회사는 원격 근무자에 한해 발급한다.
+G,GM,sentence,C0,USER-A,21,True,3,False,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.
+G,GM,sentence,C0,USER-B,0,True,2,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다.
+G,GM,sentence,C0,USER-B,2,True,3,False,매우 신속하게 보안팀은 침해 사고의 원인을 분석한다.
+G,GM,sentence,C0,USER-B,3,True,3,False,비밀번호를 모든 사용자는 90일마다 변경해야 한다.
+G,GM,sentence,C0,USER-B,4,True,2,False,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,sentence,C0,USER-B,6,True,2,False,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.
+G,GM,sentence,C0,USER-B,8,True,3,False,내부 문서를 외부 협력사는 사전 승인 없이 복사할 수 없다.
+G,GM,sentence,C0,USER-B,9,True,2,False,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,sentence,C0,USER-B,11,True,3,False,장애가 발생하면 예비 서버를 운영팀은 즉시 가동한다.
+G,GM,sentence,C0,USER-B,14,True,2,False,"원칙적으로, 보안 교육을 모든 직원은 이수해야 한다."
+G,GM,sentence,C0,USER-B,16,True,2,False,외부 메신저로 이 문서는 공유하지 않는다.
+G,GM,sentence,C0,USER-C,2,True,2,False,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.
+G,GM,sentence,C0,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.
+G,GM,sentence,C0,USER-C,10,True,2,False,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.
+G,GM,sentence,C0,USER-C,18,True,3,False,출입 시에 협력사 직원도 방문증을 패용해야 한다.
+G,GM,sentence,C0,USER-C,19,True,3,False,처리 결과를 담당자가 고객에게 통지한다.
+G,GM,sentence,C0,USER-C,21,True,3,False,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.
+G,GM,sentence,C1a,USER-A,0,True,2,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다.
+G,GM,sentence,C1a,USER-A,2,True,3,False,침해 사고의 원인을 보안팀은 매우 신속하게 분석한다.
+G,GM,sentence,C1a,USER-A,3,True,2,False,90일마다 모든 사용자는 비밀번호를 변경해야 한다.
+G,GM,sentence,C1a,USER-A,4,True,1,False,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,sentence,C1a,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.
+G,GM,sentence,C1a,USER-A,6,True,3,False,개인정보 처리 기록을 감사 담당자는 분기별로 점검한다.
+G,GM,sentence,C1a,USER-A,7,True,3,False,개발팀은 소스 코드를 암호화된 채널로 전송한다.
+G,GM,sentence,C1a,USER-A,8,True,3,False,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.
+G,GM,sentence,C1a,USER-A,9,True,3,False,공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.
+G,GM,sentence,C1a,USER-A,10,True,2,False,직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다.
+G,GM,sentence,C1a,USER-A,17,True,3,False,어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다.
+G,GM,sentence,C1a,USER-A,19,True,3,False,담당자가 처리 결과를 고객에게 통지한다.
+G,GM,sentence,C1a,USER-A,20,True,3,False,VPN 계정을 회사는 원격 근무자에 한해 발급한다.
+G,GM,sentence,C1a,USER-A,21,True,3,False,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.
+G,GM,sentence,C1a,USER-B,0,True,2,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다.
+G,GM,sentence,C1a,USER-B,4,True,2,False,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,sentence,C1a,USER-B,6,True,2,False,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.
+G,GM,sentence,C1a,USER-B,9,True,2,False,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,sentence,C1a,USER-B,11,True,3,False,장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다.
+G,GM,sentence,C1a,USER-B,16,True,2,False,외부 메신저로 이 문서는 공유하지 않는다.
+G,GM,sentence,C1a,USER-C,2,True,2,False,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.
+G,GM,sentence,C1a,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.
+G,GM,sentence,C1a,USER-C,10,True,2,False,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.
+G,GM,sentence,C1a,USER-C,18,True,3,False,출입 시에 협력사 직원도 방문증을 패용해야 한다.
+G,GM,sentence,C1a,USER-C,19,True,3,False,처리 결과를 담당자가 고객에게 통지한다.
+G,GM,sentence,C1a,USER-C,21,True,3,False,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.
+G,GM,sentence,C1,USER-A,0,True,2,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다.
+G,GM,sentence,C1,USER-A,2,True,2,False,보안팀은 침해 사고의 원인을 매우 신속하게 분석한다.
+G,GM,sentence,C1,USER-A,3,True,2,False,90일마다 모든 사용자는 비밀번호를 변경해야 한다.
+G,GM,sentence,C1,USER-A,4,True,1,False,시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,sentence,C1,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다.
+G,GM,sentence,C1,USER-A,6,True,3,False,감사 담당자는 개인정보 처리 기록을 분기별로 점검한다.
+G,GM,sentence,C1,USER-A,7,True,3,False,개발팀은 소스 코드를 암호화된 채널로 전송한다.
+G,GM,sentence,C1,USER-A,8,True,3,False,외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다.
+G,GM,sentence,C1,USER-A,9,True,2,False,보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,sentence,C1,USER-A,17,True,3,False,어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다.
+G,GM,sentence,C1,USER-A,19,True,3,False,담당자가 처리 결과를 고객에게 통지한다.
+G,GM,sentence,C1,USER-A,21,True,3,False,관리자만 개인 휴대폰을 서버실에 반입할 수 있다.
+G,GM,sentence,C1,USER-B,0,True,2,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다.
+G,GM,sentence,C1,USER-B,2,True,3,False,매우 신속하게 보안팀은 침해 사고의 원인을 분석한다.
+G,GM,sentence,C1,USER-B,4,True,2,False,로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,sentence,C1,USER-B,6,True,2,False,분기별로 감사 담당자는 개인정보 처리 기록을 점검한다.
+G,GM,sentence,C1,USER-B,11,True,3,False,장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다.
+G,GM,sentence,C1,USER-B,16,True,2,False,외부 메신저로 이 문서는 공유하지 않는다.
+G,GM,sentence,C1,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다.
+G,GM,sentence,C1,USER-C,10,True,2,False,매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다.
+G,GM,sentence,C1,USER-C,18,True,3,False,출입 시에 협력사 직원도 방문증을 패용해야 한다.
+G,GM,sentence,C1,USER-C,19,True,3,False,처리 결과를 담당자가 고객에게 통지한다.
+G,GM,sentence,C1,USER-C,21,True,3,False,서버실에 관리자만 개인 휴대폰을 반입할 수 있다.
+G,GM,excerpt,MASTER,,0,False,3,False,관리자는 매주 금요일에 접근 권한 목록을 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 매우 신속하게 침해 사고의 원인을 분석한다. 모든 사용자는 90일마다 비밀번호를 변경해야 한다. 시스템은 로그인 화면에서 다중 인증 코드를 요구한다.
+G,GM,excerpt,MASTER,,5,False,3,False,인사팀은 퇴사 당일에 해당 직원의 계정을 비활성화한다. 감사 담당자는 분기별로 개인정보 처리 기록을 점검한다. 개발팀은 암호화된 채널로 소스 코드를 전송한다. 외부 협력사는 사전 승인 없이 내부 문서를 복사할 수 없다. 보안 담당자는 공용 모니터에 기밀 자료를 표시하지 않는다.
+G,GM,excerpt,MASTER,,10,False,3,False,"관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,MASTER,,15,False,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 고객에게 처리 결과를 통지한다.
+G,GM,excerpt,C1-G,USER-A,0,True,3,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 침해 사고의 원인을 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C1-G,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 감사 담당자는 개인정보 처리 기록을 분기별로 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.
+G,GM,excerpt,C1-G,USER-A,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 지난주에 보안팀이 어제 퇴사한 직원의 노트북을 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C1-G,USER-B,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 매우 신속하게 침해 사고의 원인을 분석한다. 모든 사용자는 90일마다 비밀번호를 변경해야 한다. 로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,excerpt,C1-G,USER-B,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 분기별로 감사 담당자는 개인정보 처리 기록을 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1-G,USER-B,10,True,3,False,"관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1-G,USER-B,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 외부 메신저로 이 문서는 공유하지 않는다. 보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C1-G,USER-C,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 침해 사고의 원인을 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C1-G,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다. 감사 담당자는 개인정보 처리 기록을 분기별로 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1-G,USER-C,10,True,3,False,"매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1-G,USER-C,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 지난주에 보안팀이 어제 퇴사한 직원의 노트북을 회수했다. 출입 시에 협력사 직원도 방문증을 패용해야 한다. 담당자가 고객에게 처리 결과를 통지한다.
+G,GM,excerpt,C0,USER-A,0,True,3,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다. 전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다. 침해 사고의 원인을 보안팀은 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C0,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 개인정보 처리 기록을 감사 담당자는 분기별로 점검한다. 암호화된 채널로 개발팀은 소스 코드를 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.
+G,GM,excerpt,C0,USER-A,10,True,3,False,"직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 관리자 권한을 임시 계정은 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C0,USER-A,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C0,USER-B,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다. 매우 신속하게 보안팀은 침해 사고의 원인을 분석한다. 비밀번호를 모든 사용자는 90일마다 변경해야 한다. 로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,excerpt,C0,USER-B,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 분기별로 감사 담당자는 개인정보 처리 기록을 점검한다. 암호화된 채널로 개발팀은 소스 코드를 전송한다. 내부 문서를 외부 협력사는 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C0,USER-B,10,True,3,False,"직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다. 장애가 발생하면 예비 서버를 운영팀은 즉시 가동한다. 그러나 관리자 권한을 임시 계정은 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 보안 교육을 모든 직원은 이수해야 한다."
+G,GM,excerpt,C0,USER-B,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 외부 메신저로 이 문서는 공유하지 않는다. 보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C0,USER-C,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 전체 데이터를 백업 서버는 매일 새벽 3시에 복제한다. 보안팀은 침해 사고의 원인을 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C0,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다. 개인정보 처리 기록을 감사 담당자는 분기별로 점검한다. 암호화된 채널로 개발팀은 소스 코드를 전송한다. 내부 문서를 외부 협력사는 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C0,USER-C,10,True,3,False,"매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 관리자 권한을 임시 계정은 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C0,USER-C,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다. 출입 시에 협력사 직원도 방문증을 패용해야 한다. 처리 결과를 담당자가 고객에게 통지한다.
+G,GM,excerpt,C1a,USER-A,0,True,3,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 침해 사고의 원인을 보안팀은 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C1a,USER-A,5,True,4,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 개인정보 처리 기록을 감사 담당자는 분기별로 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 공용 모니터에 보안 담당자는 기밀 자료를 표시하지 않는다.
+G,GM,excerpt,C1a,USER-A,10,True,3,False,"직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1a,USER-A,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C1a,USER-B,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 매우 신속하게 침해 사고의 원인을 분석한다. 모든 사용자는 90일마다 비밀번호를 변경해야 한다. 로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,excerpt,C1a,USER-B,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 분기별로 감사 담당자는 개인정보 처리 기록을 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1a,USER-B,10,True,3,False,"직원 노트북을 관리자는 매월 첫째 주에 무작위로 점검한다. 장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1a,USER-B,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 외부 메신저로 이 문서는 공유하지 않는다. 보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C1a,USER-C,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 침해 사고의 원인을 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C1a,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다. 개인정보 처리 기록을 감사 담당자는 분기별로 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1a,USER-C,10,True,3,False,"매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1a,USER-C,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다. 출입 시에 협력사 직원도 방문증을 패용해야 한다. 처리 결과를 담당자가 고객에게 통지한다.
+G,GM,excerpt,C1,USER-A,0,True,3,False,매주 금요일에 관리자는 접근 권한 목록을 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 침해 사고의 원인을 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C1,USER-A,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 감사 담당자는 개인정보 처리 기록을 분기별로 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1,USER-A,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C1,USER-B,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 매우 신속하게 보안팀은 침해 사고의 원인을 분석한다. 모든 사용자는 90일마다 비밀번호를 변경해야 한다. 로그인 화면에서 시스템은 다중 인증 코드를 요구한다.
+G,GM,excerpt,C1,USER-B,5,True,3,False,퇴사 당일에 인사팀은 해당 직원의 계정을 비활성화한다. 분기별로 감사 담당자는 개인정보 처리 기록을 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1,USER-B,10,True,3,False,"관리자는 매월 첫째 주에 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 예비 서버를 즉시 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1,USER-B,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 외부 메신저로 이 문서는 공유하지 않는다. 보안팀이 지난주에 어제 퇴사한 직원의 노트북을 회수했다. 협력사 직원도 출입 시에 방문증을 패용해야 한다. 담당자가 처리 결과를 고객에게 통지한다.
+G,GM,excerpt,C1,USER-C,0,True,3,False,관리자는 접근 권한 목록을 매주 금요일에 검토한다. 백업 서버는 매일 새벽 3시에 전체 데이터를 복제한다. 보안팀은 침해 사고의 원인을 매우 신속하게 분석한다. 90일마다 모든 사용자는 비밀번호를 변경해야 한다. 시스템은 다중 인증 코드를 로그인 화면에서 요구한다.
+G,GM,excerpt,C1,USER-C,5,True,3,False,인사팀은 해당 직원의 계정을 퇴사 당일에 비활성화한다. 감사 담당자는 개인정보 처리 기록을 분기별로 점검한다. 개발팀은 소스 코드를 암호화된 채널로 전송한다. 외부 협력사는 내부 문서를 사전 승인 없이 복사할 수 없다. 보안 담당자는 기밀 자료를 공용 모니터에 표시하지 않는다.
+G,GM,excerpt,C1,USER-C,10,True,3,False,"매월 첫째 주에 관리자는 직원 노트북을 무작위로 점검한다. 장애가 발생하면 운영팀은 즉시 예비 서버를 가동한다. 그러나 임시 계정은 관리자 권한을 가질 수 없다. 접속 기록은 1년간 보관된다. 원칙적으로, 모든 직원은 보안 교육을 이수해야 한다."
+G,GM,excerpt,C1,USER-C,15,True,4,False,주말에는 외부 원격 접속이 차단된다. 이 문서는 외부 메신저로 공유하지 않는다. 어제 퇴사한 직원의 노트북을 보안팀이 지난주에 회수했다. 출입 시에 협력사 직원도 방문증을 패용해야 한다. 처리 결과를 담당자가 고객에게 통지한다.
